@@ -1,0 +1,875 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5fe9bf42-b1da-4640-a6ad-84f7d040da01")
+	(paper "A5")
+	(title_block
+		(title "Card: Program Counter")
+		(company "DarcyJProjects")
+	)
+	(lib_symbols
+		(symbol "power:VCC"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VCC\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(bus_entry
+		(at 82.55 72.39)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e89c026-8736-489b-81f7-4ce47b2c67f0")
+	)
+	(bus_entry
+		(at 82.55 82.55)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fe361e8-1793-4e32-a636-8f29afdd869e")
+	)
+	(bus_entry
+		(at 82.55 77.47)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c48878d6-57cf-481f-8abd-43c906c25bcf")
+	)
+	(bus_entry
+		(at 82.55 74.93)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5fc6d48-4277-4168-9fd3-3b6916207359")
+	)
+	(bus_entry
+		(at 82.55 85.09)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f59bd78c-ce8d-4cc4-ba5a-b190a876fe12")
+	)
+	(bus_entry
+		(at 82.55 80.01)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcb91149-a1dd-4592-939e-b6861918bcef")
+	)
+	(wire
+		(pts
+			(xy 91.44 60.96) (xy 91.44 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07620fa4-f448-416c-94cd-21b79b7d8629")
+	)
+	(bus
+		(pts
+			(xy 81.28 55.88) (xy 93.98 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21017833-a9b7-4645-9743-957a1c609f62")
+	)
+	(wire
+		(pts
+			(xy 82.55 80.01) (xy 69.85 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "425e88c1-6d2c-4615-8973-ebb64baa3cd1")
+	)
+	(wire
+		(pts
+			(xy 82.55 77.47) (xy 69.85 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c0f3ffd-5f7f-4d35-ac99-c8bc52b7d20b")
+	)
+	(wire
+		(pts
+			(xy 82.55 82.55) (xy 69.85 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6104452f-456d-4d07-a40d-a218e6de16ec")
+	)
+	(bus
+		(pts
+			(xy 85.09 58.42) (xy 93.98 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86d41228-37e9-4f12-a345-ca471e32c077")
+	)
+	(bus
+		(pts
+			(xy 160.02 55.88) (xy 160.02 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c775af1-f355-4055-94a7-e86c4ed6a481")
+	)
+	(wire
+		(pts
+			(xy 48.26 53.34) (xy 48.26 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cfe6945-e02b-426a-9607-eed246bb5d88")
+	)
+	(wire
+		(pts
+			(xy 55.88 58.42) (xy 48.26 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3c9d90d-19be-412c-9a52-253e00e22137")
+	)
+	(wire
+		(pts
+			(xy 82.55 74.93) (xy 69.85 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5a43c0e-47c7-46c3-b2ba-9af3c93b38bc")
+	)
+	(bus
+		(pts
+			(xy 53.34 48.26) (xy 53.34 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af4d87df-508d-4689-aa6f-b10893718902")
+	)
+	(bus
+		(pts
+			(xy 160.02 48.26) (xy 53.34 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4aab94a-3077-47dc-8568-f4a03e2bc73f")
+	)
+	(wire
+		(pts
+			(xy 82.55 85.09) (xy 69.85 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c782bc42-2fde-49d7-928f-8dfa68e0c211")
+	)
+	(wire
+		(pts
+			(xy 93.98 60.96) (xy 91.44 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d175b841-ceaf-4bcf-869c-e9bc1c9bfbcd")
+	)
+	(wire
+		(pts
+			(xy 129.54 60.96) (xy 132.08 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbe03595-972a-4072-8d8f-67bbf825a653")
+	)
+	(wire
+		(pts
+			(xy 82.55 72.39) (xy 69.85 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0f96d1d-488c-40d3-b202-34c67dbf04e5")
+	)
+	(bus
+		(pts
+			(xy 157.48 55.88) (xy 160.02 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e129ded9-bd6b-45dd-a06d-bfa0a449a798")
+	)
+	(bus
+		(pts
+			(xy 118.11 55.88) (xy 132.08 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2ec298a-4159-44a8-9d3f-4a53bd7e90c2")
+	)
+	(wire
+		(pts
+			(xy 129.54 63.5) (xy 132.08 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5aba6f2-7c92-4d4c-9c65-410722d77e7c")
+	)
+	(wire
+		(pts
+			(xy 129.54 58.42) (xy 132.08 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6b023de-14e2-49f4-ac01-733420193b1a")
+	)
+	(bus
+		(pts
+			(xy 53.34 55.88) (xy 55.88 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbd16f45-9e04-42fd-bafd-26ba661d19a7")
+	)
+	(bus
+		(pts
+			(xy 85.09 58.42) (xy 85.09 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff069cc4-4bdf-41bf-867c-bc4cb2639266")
+	)
+	(label "PCBA[0..5]"
+		(at 85.09 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "17e5ae84-e785-49ef-8b2e-0b27c1bf9a72")
+	)
+	(label "PCBA1"
+		(at 69.85 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "272be19b-c44b-4a31-be76-367bd7dec730")
+	)
+	(label "T1"
+		(at 129.54 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "275cecc0-3ac8-4c32-9b2f-2af914b052a8")
+	)
+	(label "BRANCH_ENABLE"
+		(at 91.44 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3625504e-3822-455f-a812-7e0f4e395a91")
+	)
+	(label "T2"
+		(at 129.54 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "48b8622e-8e3e-4385-9b2f-6c6d23775c6e")
+	)
+	(label "PCBA3"
+		(at 69.85 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e1bbe74-5286-4eff-ad4d-b8b2da7f8eed")
+	)
+	(label "PCBA0"
+		(at 69.85 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "59214c15-323d-49c3-8d68-386f6d2e53ea")
+	)
+	(label "PC_RESET"
+		(at 129.54 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5f37a92c-e27c-4fd2-99c6-323fa6719330")
+	)
+	(label "PCBA4"
+		(at 69.85 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "83d4de90-d539-43c3-8a05-a4f4eb3231cb")
+	)
+	(label "PCBA2"
+		(at 69.85 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "87fbd1ad-2c38-4b0c-8923-116f2f1d8c92")
+	)
+	(label "PCBA5"
+		(at 69.85 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a16b334b-bc7f-4a16-9cb9-b2b4385ae309")
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 48.26 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89aeefbd-6c0e-4f07-8f44-97552b1a1c76")
+		(property "Reference" "#PWR02"
+			(at 48.26 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "24V"
+			(at 48.26 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 48.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74506f8b-9e77-4035-ba21-249a36471e65")
+		)
+		(instances
+			(project "card_program_counter"
+				(path "/5fe9bf42-b1da-4640-a6ad-84f7d040da01"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 132.08 53.34)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9dba5eb9-9102-4510-84a9-1b07c7050835")
+		(property "Sheetname" "6bit_MS_Register"
+			(at 132.08 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "6bit_MS_Register.kicad_sch"
+			(at 132.08 66.802 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "M[0..5]" input
+			(at 132.08 55.88 180)
+			(uuid "3558cdb8-6d42-45d3-b327-d7441f90f08f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RESET" input
+			(at 132.08 58.42 180)
+			(uuid "88ff956b-aae7-498e-b7b0-183ec3e7abdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "S[0..5]" output
+			(at 157.48 55.88 0)
+			(uuid "50253798-629a-4c4f-b9ad-df25ac85af7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "T1" input
+			(at 132.08 60.96 180)
+			(uuid "038a2692-75df-41ab-867e-118b0a9cd6fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "T2" input
+			(at 132.08 63.5 180)
+			(uuid "43549348-7d86-48d8-9dbe-a8a172a6ae7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "card_program_counter"
+				(path "/5fe9bf42-b1da-4640-a6ad-84f7d040da01"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 53.34)
+		(size 25.4 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cc509792-8fc1-45e4-95b6-6191a7e24e5a")
+		(property "Sheetname" "6bit_Incrementer"
+			(at 55.88 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "6bit_Incrementer.kicad_sch"
+			(at 52.578 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A[0..5]" input
+			(at 55.88 55.88 180)
+			(uuid "4028bbb1-6d6d-4bd3-bd13-61d5c0eb36f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CIN" input
+			(at 55.88 58.42 180)
+			(uuid "cc031d45-ed12-4fcb-8ad7-58282fbecc3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "S[0..5]" output
+			(at 81.28 55.88 0)
+			(uuid "4448d5cd-3833-4589-ae38-9fe5bacf96a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "card_program_counter"
+				(path "/5fe9bf42-b1da-4640-a6ad-84f7d040da01"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 53.34)
+		(size 24.13 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f1f2e368-8072-4b95-95e6-9c8c69ded533")
+		(property "Sheetname" "2in_6bit_Multiplexer"
+			(at 93.98 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "2in_6bit_Multiplexer.kicad_sch"
+			(at 92.202 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A[0..5]" input
+			(at 93.98 55.88 180)
+			(uuid "d0e4e2a1-e431-43ba-b955-62306c88a129")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B[0..5]" input
+			(at 93.98 58.42 180)
+			(uuid "cad91f1a-f9d4-4695-9009-5f489a0f60a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SELECT" input
+			(at 93.98 60.96 180)
+			(uuid "d7b4721a-74f0-44fb-827f-49aad7f1566e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Q[0..5]" output
+			(at 118.11 55.88 0)
+			(uuid "5a821a2c-e0e5-4eda-8059-d9ed8da9b847")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "card_program_counter"
+				(path "/5fe9bf42-b1da-4640-a6ad-84f7d040da01"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
