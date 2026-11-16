@@ -661,7 +661,7 @@
         "uuid": "5fe9bf42-b1da-4640-a6ad-84f7d040da01"
       }
     ],
-    "used_designators": "D1-142,#PWR1-71,K1-71,J1-2",
+    "used_designators": "D1-144,#PWR1-72,K1-72,J1-2",
     "variants": []
   },
   "sheets": [
@@ -704,6 +704,10 @@
     [
       "f1f2e368-8072-4b95-95e6-9c8c69ded533",
       "2in_6bit_Multiplexer"
+    ],
+    [
+      "0142933c-b0f0-4502-90bf-70c397e3efeb",
+      "6bit_Contactor"
     ]
   ],
   "text_variables": {},

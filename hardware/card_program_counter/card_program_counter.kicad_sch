@@ -3059,6 +3059,12 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 185.42 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f85f96f9-f8bb-43f2-8f58-e2650ffd8098")
+	)
 	(bus_entry
 		(at 107.95 46.99)
 		(size 2.54 2.54)
@@ -3125,6 +3131,16 @@
 	)
 	(bus
 		(pts
+			(xy 137.16 57.15) (xy 139.7 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c3ceece-b789-4d39-b816-48d5a402bd64")
+	)
+	(bus
+		(pts
 			(xy 106.68 30.48) (xy 119.38 30.48)
 		)
 		(stroke
@@ -3153,6 +3169,16 @@
 		)
 		(uuid "4c0f3ffd-5f7f-4d35-ac99-c8bc52b7d20b")
 	)
+	(bus
+		(pts
+			(xy 185.42 30.48) (xy 189.23 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eb84cbe-b79f-4f18-8e8b-374e63506cef")
+	)
 	(wire
 		(pts
 			(xy 107.95 57.15) (xy 95.25 57.15)
@@ -3162,6 +3188,16 @@
 			(type default)
 		)
 		(uuid "6104452f-456d-4d07-a40d-a218e6de16ec")
+	)
+	(bus
+		(pts
+			(xy 166.37 57.15) (xy 168.91 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72a4e113-8d93-4158-94ed-951c2c5f275e")
 	)
 	(bus
 		(pts
@@ -3323,6 +3359,16 @@
 		)
 		(uuid "fbd16f45-9e04-42fd-bafd-26ba661d19a7")
 	)
+	(wire
+		(pts
+			(xy 137.16 59.69) (xy 139.7 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd58508e-344f-498b-824b-7a5d72800e39")
+	)
 	(bus
 		(pts
 			(xy 110.49 33.02) (xy 110.49 66.04)
@@ -3332,6 +3378,16 @@
 			(type default)
 		)
 		(uuid "ff069cc4-4bdf-41bf-867c-bc4cb2639266")
+	)
+	(label "PC[0..5]"
+		(at 137.16 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1452fe14-0759-49cf-a2a2-4eada9da6792")
 	)
 	(label "PCBA[0..5]"
 		(at 110.49 66.04 180)
@@ -3442,6 +3498,36 @@
 			(justify right bottom)
 		)
 		(uuid "a16b334b-bc7f-4a16-9cb9-b2b4385ae309")
+	)
+	(label "PROGRAM"
+		(at 137.16 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a4f93b1a-cd2c-4c58-95ff-cb0b90210387")
+	)
+	(label "CAB[0..5]"
+		(at 168.91 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df0e2c11-a1e8-4617-a7e7-3e7bdddd32ad")
+	)
+	(label "PC[0..5]"
+		(at 189.23 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e101a36c-4b76-43a6-a7bc-bd7465db9066")
 	)
 	(symbol
 		(lib_id "Connector:DIN41612_03x32_C_Split")
@@ -5701,6 +5787,82 @@
 				(path "/5fe9bf42-b1da-4640-a6ad-84f7d040da01"
 					(reference "J1")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 54.61)
+		(size 26.67 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0142933c-b0f0-4502-90bf-70c397e3efeb")
+		(property "Sheetname" "6bit_Contactor"
+			(at 139.7 53.8984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "6bit_Contactor.kicad_sch"
+			(at 139.7 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN[0..5]" input
+			(at 139.7 57.15 180)
+			(uuid "b52bb39a-7257-4b07-b430-0d5cf5bc2d1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT[0..5]" output
+			(at 166.37 57.15 0)
+			(uuid "9a83da76-2344-466a-9614-0dafad00df99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PROGRAM" input
+			(at 139.7 59.69 180)
+			(uuid "ff54f21b-0aef-4d44-8161-010a548f7671")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "card_program_counter"
+				(path "/5fe9bf42-b1da-4640-a6ad-84f7d040da01"
+					(page "11")
 				)
 			)
 		)
