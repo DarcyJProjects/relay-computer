@@ -1,0 +1,20 @@
+# Lock files
+~*.lck
+
+# Backups, restores, and autosaves
+*-backups/
+_restore_backup_*/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.kicad_prl-bak
+_autosave-*
+*~
+
+# Local settings and caches
+*.kicad_prl
+fp-info-cache
+.history/
+hardware/card_program_counter/card_program_counter.kicad_prl
