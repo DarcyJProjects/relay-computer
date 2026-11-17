@@ -3295,7 +3295,7 @@
 		(uuid "f354e202-47bc-49e9-88c8-f5d9b45ea53b")
 	)
 	(junction
-		(at 185.42 30.48)
+		(at 195.58 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f85f96f9-f8bb-43f2-8f58-e2650ffd8098")
@@ -3322,7 +3322,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 35.56) (xy 116.84 45.72)
+			(xy 127 50.8) (xy 127 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3402,7 +3402,7 @@
 	)
 	(bus
 		(pts
-			(xy 137.16 57.15) (xy 139.7 57.15)
+			(xy 147.32 72.39) (xy 149.86 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3412,7 +3412,7 @@
 	)
 	(bus
 		(pts
-			(xy 106.68 30.48) (xy 119.38 30.48)
+			(xy 116.84 45.72) (xy 129.54 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3482,7 +3482,7 @@
 	)
 	(bus
 		(pts
-			(xy 185.42 30.48) (xy 189.23 30.48)
+			(xy 195.58 45.72) (xy 199.39 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3502,7 +3502,7 @@
 	)
 	(bus
 		(pts
-			(xy 166.37 57.15) (xy 168.91 57.15)
+			(xy 176.53 72.39) (xy 179.07 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3552,7 +3552,7 @@
 	)
 	(bus
 		(pts
-			(xy 111.76 33.02) (xy 119.38 33.02)
+			(xy 121.92 48.26) (xy 129.54 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3572,7 +3572,7 @@
 	)
 	(bus
 		(pts
-			(xy 185.42 30.48) (xy 185.42 22.86)
+			(xy 195.58 45.72) (xy 195.58 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3582,7 +3582,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 27.94) (xy 73.66 33.02)
+			(xy 83.82 43.18) (xy 83.82 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3602,7 +3602,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 33.02) (xy 73.66 33.02)
+			(xy 91.44 48.26) (xy 83.82 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3622,7 +3622,7 @@
 	)
 	(bus
 		(pts
-			(xy 78.74 22.86) (xy 78.74 30.48)
+			(xy 88.9 38.1) (xy 88.9 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3672,7 +3672,7 @@
 	)
 	(bus
 		(pts
-			(xy 185.42 22.86) (xy 78.74 22.86)
+			(xy 195.58 38.1) (xy 88.9 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3692,7 +3692,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 35.56) (xy 116.84 35.56)
+			(xy 129.54 50.8) (xy 127 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3712,7 +3712,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 35.56) (xy 157.48 35.56)
+			(xy 165.1 50.8) (xy 167.64 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3722,7 +3722,7 @@
 	)
 	(bus
 		(pts
-			(xy 182.88 30.48) (xy 185.42 30.48)
+			(xy 193.04 45.72) (xy 195.58 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3732,7 +3732,7 @@
 	)
 	(bus
 		(pts
-			(xy 143.51 30.48) (xy 157.48 30.48)
+			(xy 153.67 45.72) (xy 167.64 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3752,7 +3752,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 38.1) (xy 157.48 38.1)
+			(xy 165.1 53.34) (xy 167.64 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3762,7 +3762,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 33.02) (xy 157.48 33.02)
+			(xy 165.1 48.26) (xy 167.64 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3792,7 +3792,7 @@
 	)
 	(bus
 		(pts
-			(xy 78.74 30.48) (xy 81.28 30.48)
+			(xy 88.9 45.72) (xy 91.44 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3802,7 +3802,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 59.69) (xy 139.7 59.69)
+			(xy 147.32 74.93) (xy 149.86 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3812,7 +3812,7 @@
 	)
 	(bus
 		(pts
-			(xy 111.76 33.02) (xy 111.76 41.91)
+			(xy 121.92 48.26) (xy 121.92 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3991,7 +3991,7 @@
 		(uuid "137b96cd-4604-4db1-bcc5-30d26fd2bf9c")
 	)
 	(label "PC[0..5]"
-		(at 137.16 57.15 180)
+		(at 147.32 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4001,7 +4001,7 @@
 		(uuid "1452fe14-0759-49cf-a2a2-4eada9da6792")
 	)
 	(label "PCBA[0..5]"
-		(at 111.76 41.91 180)
+		(at 121.92 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4091,7 +4091,7 @@
 		(uuid "2611516f-3872-492f-b533-8c8efa6f5689")
 	)
 	(label "T1"
-		(at 154.94 35.56 180)
+		(at 165.1 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4181,7 +4181,7 @@
 		(uuid "34a10cea-f330-4cdf-a7fa-290861716a09")
 	)
 	(label "BRANCH_ENABLE"
-		(at 116.84 45.72 0)
+		(at 127 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4341,7 +4341,7 @@
 		(uuid "48886c58-34d1-4a78-9911-5d974b4f74f1")
 	)
 	(label "T2"
-		(at 154.94 38.1 180)
+		(at 165.1 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4521,7 +4521,7 @@
 		(uuid "5f24380c-8250-421a-be5f-7d0dc3ddf847")
 	)
 	(label "PC_RESET"
-		(at 154.94 33.02 180)
+		(at 165.1 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4891,7 +4891,7 @@
 		(uuid "a0ac3428-5fac-4125-8168-eb4ebedb52c0")
 	)
 	(label "PROGRAM"
-		(at 137.16 59.69 180)
+		(at 147.32 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5211,7 +5211,7 @@
 		(uuid "decdc4ee-8567-485c-9770-8ba5f8f10f8f")
 	)
 	(label "CAB[0..5]"
-		(at 168.91 57.15 0)
+		(at 179.07 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5251,7 +5251,7 @@
 		(uuid "e05c52b5-3766-4929-bbe8-6893e78e3f33")
 	)
 	(label "PC[0..5]"
-		(at 189.23 30.48 0)
+		(at 199.39 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7340,7 +7340,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 73.66 27.94 0)
+		(at 83.82 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7351,7 +7351,7 @@
 		(fields_autoplaced yes)
 		(uuid "89aeefbd-6c0e-4f07-8f44-97552b1a1c76")
 		(property "Reference" "#PWR02"
-			(at 73.66 31.75 0)
+			(at 83.82 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7362,7 +7362,7 @@
 			)
 		)
 		(property "Value" "24V"
-			(at 73.66 22.86 0)
+			(at 83.82 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7372,7 +7372,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 27.94 0)
+			(at 83.82 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7383,7 +7383,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 27.94 0)
+			(at 83.82 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,7 +7394,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 73.66 27.94 0)
+			(at 83.82 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7859,7 +7859,7 @@
 		)
 	)
 	(sheet
-		(at 139.7 54.61)
+		(at 149.86 69.85)
 		(size 26.67 8.89)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7875,7 +7875,7 @@
 		)
 		(uuid "0142933c-b0f0-4502-90bf-70c397e3efeb")
 		(property "Sheetname" "6bit_Contactor"
-			(at 139.7 53.8984 0)
+			(at 149.86 69.1384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7886,7 +7886,7 @@
 			)
 		)
 		(property "Sheetfile" "6bit_Contactor.kicad_sch"
-			(at 139.7 64.0846 0)
+			(at 149.86 79.3246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7897,7 +7897,7 @@
 			)
 		)
 		(pin "IN[0..5]" input
-			(at 139.7 57.15 180)
+			(at 149.86 72.39 180)
 			(uuid "b52bb39a-7257-4b07-b430-0d5cf5bc2d1b")
 			(effects
 				(font
@@ -7907,7 +7907,7 @@
 			)
 		)
 		(pin "OUT[0..5]" output
-			(at 166.37 57.15 0)
+			(at 176.53 72.39 0)
 			(uuid "9a83da76-2344-466a-9614-0dafad00df99")
 			(effects
 				(font
@@ -7917,7 +7917,7 @@
 			)
 		)
 		(pin "PROGRAM" input
-			(at 139.7 59.69 180)
+			(at 149.86 74.93 180)
 			(uuid "ff54f21b-0aef-4d44-8161-010a548f7671")
 			(effects
 				(font
@@ -7935,7 +7935,7 @@
 		)
 	)
 	(sheet
-		(at 157.48 27.94)
+		(at 167.64 43.18)
 		(size 25.4 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7950,7 +7950,7 @@
 		)
 		(uuid "9dba5eb9-9102-4510-84a9-1b07c7050835")
 		(property "Sheetname" "6bit_MS_Register"
-			(at 157.48 27.2284 0)
+			(at 167.64 42.4684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7961,7 +7961,7 @@
 			)
 		)
 		(property "Sheetfile" "6bit_MS_Register.kicad_sch"
-			(at 157.48 41.402 0)
+			(at 167.64 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7972,7 +7972,7 @@
 			)
 		)
 		(pin "M[0..5]" input
-			(at 157.48 30.48 180)
+			(at 167.64 45.72 180)
 			(uuid "3558cdb8-6d42-45d3-b327-d7441f90f08f")
 			(effects
 				(font
@@ -7982,7 +7982,7 @@
 			)
 		)
 		(pin "RESET" input
-			(at 157.48 33.02 180)
+			(at 167.64 48.26 180)
 			(uuid "88ff956b-aae7-498e-b7b0-183ec3e7abdf")
 			(effects
 				(font
@@ -7992,7 +7992,7 @@
 			)
 		)
 		(pin "S[0..5]" output
-			(at 182.88 30.48 0)
+			(at 193.04 45.72 0)
 			(uuid "50253798-629a-4c4f-b9ad-df25ac85af7e")
 			(effects
 				(font
@@ -8002,7 +8002,7 @@
 			)
 		)
 		(pin "T1" input
-			(at 157.48 35.56 180)
+			(at 167.64 50.8 180)
 			(uuid "038a2692-75df-41ab-867e-118b0a9cd6fb")
 			(effects
 				(font
@@ -8012,7 +8012,7 @@
 			)
 		)
 		(pin "T2" input
-			(at 157.48 38.1 180)
+			(at 167.64 53.34 180)
 			(uuid "43549348-7d86-48d8-9dbe-a8a172a6ae7d")
 			(effects
 				(font
@@ -8030,7 +8030,7 @@
 		)
 	)
 	(sheet
-		(at 81.28 27.94)
+		(at 91.44 43.18)
 		(size 25.4 7.62)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8045,7 +8045,7 @@
 		)
 		(uuid "cc509792-8fc1-45e4-95b6-6191a7e24e5a")
 		(property "Sheetname" "6bit_Incrementer"
-			(at 81.28 27.2284 0)
+			(at 91.44 42.4684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8056,7 +8056,7 @@
 			)
 		)
 		(property "Sheetfile" "6bit_Incrementer.kicad_sch"
-			(at 77.978 36.322 0)
+			(at 88.138 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8067,7 +8067,7 @@
 			)
 		)
 		(pin "A[0..5]" input
-			(at 81.28 30.48 180)
+			(at 91.44 45.72 180)
 			(uuid "4028bbb1-6d6d-4bd3-bd13-61d5c0eb36f3")
 			(effects
 				(font
@@ -8077,7 +8077,7 @@
 			)
 		)
 		(pin "CIN" input
-			(at 81.28 33.02 180)
+			(at 91.44 48.26 180)
 			(uuid "cc031d45-ed12-4fcb-8ad7-58282fbecc3a")
 			(effects
 				(font
@@ -8087,7 +8087,7 @@
 			)
 		)
 		(pin "S[0..5]" output
-			(at 106.68 30.48 0)
+			(at 116.84 45.72 0)
 			(uuid "4448d5cd-3833-4589-ae38-9fe5bacf96a1")
 			(effects
 				(font
@@ -8105,7 +8105,7 @@
 		)
 	)
 	(sheet
-		(at 119.38 27.94)
+		(at 129.54 43.18)
 		(size 24.13 8.89)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8120,7 +8120,7 @@
 		)
 		(uuid "f1f2e368-8072-4b95-95e6-9c8c69ded533")
 		(property "Sheetname" "2in_6bit_Multiplexer"
-			(at 119.38 27.2284 0)
+			(at 129.54 42.4684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8131,7 +8131,7 @@
 			)
 		)
 		(property "Sheetfile" "2in_6bit_Multiplexer.kicad_sch"
-			(at 117.602 38.1 0)
+			(at 127.762 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8142,7 +8142,7 @@
 			)
 		)
 		(pin "A[0..5]" input
-			(at 119.38 30.48 180)
+			(at 129.54 45.72 180)
 			(uuid "d0e4e2a1-e431-43ba-b955-62306c88a129")
 			(effects
 				(font
@@ -8152,7 +8152,7 @@
 			)
 		)
 		(pin "B[0..5]" input
-			(at 119.38 33.02 180)
+			(at 129.54 48.26 180)
 			(uuid "cad91f1a-f9d4-4695-9009-5f489a0f60a4")
 			(effects
 				(font
@@ -8162,7 +8162,7 @@
 			)
 		)
 		(pin "SELECT" input
-			(at 119.38 35.56 180)
+			(at 129.54 50.8 180)
 			(uuid "d7b4721a-74f0-44fb-827f-49aad7f1566e")
 			(effects
 				(font
@@ -8172,7 +8172,7 @@
 			)
 		)
 		(pin "Q[0..5]" output
-			(at 143.51 30.48 0)
+			(at 153.67 45.72 0)
 			(uuid "5a821a2c-e0e5-4eda-8059-d9ed8da9b847")
 			(effects
 				(font
