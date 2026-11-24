@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "card_led_array") (type "KiCad") (uri "C:/Users/darcy/OneDrive/Documents/GitHub/relay-computer/hardware/card_led_array.pretty") (options "") (descr ""))
+)
