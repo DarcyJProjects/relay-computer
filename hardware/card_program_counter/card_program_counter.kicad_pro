@@ -211,6 +211,7 @@
       ],
       "track_widths": [
         0.0,
+        0.2,
         1.5
       ],
       "tuning_pattern_settings": {
@@ -637,6 +638,10 @@
       {
         "netclass": "HIGH_FANOUT",
         "pattern": "/R*_*"
+      },
+      {
+        "netclass": "HIGH_FANOUT",
+        "pattern": "/*PWR*"
       }
     ]
   },
@@ -781,7 +786,7 @@
         "uuid": "5fe9bf42-b1da-4640-a6ad-84f7d040da01"
       }
     ],
-    "used_designators": "D1-144,#PWR1-74,C1-2,K1-72,J1-2,F1",
+    "used_designators": "D1-144,#PWR1-78,C1-2,K1-72,J1-2,RN1-4,F1",
     "variants": []
   },
   "sheets": [
