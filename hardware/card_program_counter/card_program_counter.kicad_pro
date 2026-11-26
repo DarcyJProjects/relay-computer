@@ -651,7 +651,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "card_program_counter.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
