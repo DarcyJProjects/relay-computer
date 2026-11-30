@@ -649,7 +649,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../../fabrication test outputs/pc/",
       "specctra_dsn": "",
       "step": "card_program_counter.step",
       "vrml": ""
@@ -786,7 +786,7 @@
         "uuid": "5fe9bf42-b1da-4640-a6ad-84f7d040da01"
       }
     ],
-    "used_designators": "D1-144,#PWR1-78,C1-2,K1-72,J1-2,RN1-4,F1",
+    "used_designators": "D1-144,#PWR1-83,#PWR87-88,#PWR95-96,C1-2,K1-72,J1-6,RN1-4,F1",
     "variants": []
   },
   "sheets": [
