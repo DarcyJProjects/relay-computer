@@ -8782,6 +8782,16 @@
 		)
 		(uuid "052f86fd-e9f1-4eeb-bb60-d2563089c69e")
 	)
+	(label "ZF"
+		(at 163.83 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "068499a5-0a37-4e6f-838d-886f0c4032da")
+	)
 	(label "PC1"
 		(at 347.98 199.39 0)
 		(effects
@@ -11275,87 +11285,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 130.81 64.77 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "20a2814b-f074-4be8-9a71-a53aed943d32")
-		(property "Reference" "C1"
-			(at 127 63.754 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF"
-			(at 127 66.294 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 129.8448 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 130.81 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "52ffcb32-415b-4da0-8b43-57cdeafe675f")
-		)
-		(pin "2"
-			(uuid "a66947dc-38fd-4cdf-a6c2-9a2b49a36f66")
-		)
-		(instances
-			(project "card_program_counter"
-				(path "/5fe9bf42-b1da-4640-a6ad-84f7d040da01"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:DIN41612_03x32_C_Split")
 		(at 134.62 172.72 0)
 		(unit 1)
@@ -11714,6 +11643,87 @@
 			(project "card_program_counter"
 				(path "/5fe9bf42-b1da-4640-a6ad-84f7d040da01"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 130.81 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2832157f-1492-4389-a53c-e19cae2fdeb3")
+		(property "Reference" "C1"
+			(at 134.62 65.786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 134.62 63.246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+			(at 131.7752 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c42c1466-1302-4f1f-8715-38c60c186cf1")
+		)
+		(pin "2"
+			(uuid "5fae771e-b49c-42d5-8c10-3f68143cc562")
+		)
+		(instances
+			(project "card_program_counter"
+				(path "/5fe9bf42-b1da-4640-a6ad-84f7d040da01"
+					(reference "C1")
 					(unit 1)
 				)
 			)

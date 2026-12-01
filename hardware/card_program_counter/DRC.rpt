@@ -1,0 +1,221 @@
+** Drc report for card_program_counter.kicad_pcb **
+** Created on 2026-12-01T10:51:27 **
+** Report includes: Errors, Warnings **
+
+** Found 49 DRC violations **
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(2.5400 mm, 15.1750 mm): PTH pad [<no net>] of D1
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(2.5400 mm, 116.8500 mm): PTH pad [<no net>] of D1
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(2.5400 mm, 218.5250 mm): PTH pad [<no net>] of D1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(85.0190 mm, 63.2570 mm): Reference field of K46
+    @(77.6675 mm, 63.7600 mm): Segment of K46 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(81.9225 mm, 62.5600 mm): Reference field of D103
+    @(85.0190 mm, 63.2570 mm): Reference field of K46
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(174.7865 mm, 203.8420 mm): Reference field of K60
+    @(175.3100 mm, 203.8600 mm): Segment of K60 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 38.1150 mm): PTH pad d12 [unconnected-(D1-Padd12)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 210.8350 mm): PTH pad a4 [Net-(D1-Pada4)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 205.7550 mm): PTH pad a6 [Net-(D1-Pada6)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 200.6750 mm): PTH pad a8 [Net-(D1-Pada8)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 215.9150 mm): PTH pad a2 [Net-(D1-Pada2)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 195.5950 mm): PTH pad a10 [Net-(D1-Pada10)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 190.5150 mm): PTH pad a12 [Net-(D1-Pada12)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 185.4350 mm): PTH pad a14 [unconnected-(D1-Pada14)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 180.3550 mm): PTH pad a16 [unconnected-(D1-Pada16)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 175.2750 mm): PTH pad a18 [Net-(D1-Pada18)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 170.1950 mm): PTH pad a20 [Net-(D1-Pada20)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 165.1150 mm): PTH pad b2 [Net-(D1-Padb2)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 109.2350 mm): PTH pad c4 [Net-(D1-Padc4)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 104.1550 mm): PTH pad c6 [unconnected-(D1-Padc6)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 99.0750 mm): PTH pad c8 [unconnected-(D1-Padc8)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 83.8350 mm): PTH pad c14 [Net-(D1-Padc14)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 78.7550 mm): PTH pad c16 [Net-(D1-Padc16)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 73.6750 mm): PTH pad c18 [Net-(D1-Padc18)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 68.5950 mm): PTH pad c20 [Net-(D1-Padc20)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 63.5150 mm): PTH pad d2 [unconnected-(D1-Padd2)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 58.4350 mm): PTH pad d4 [unconnected-(D1-Padd4)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 53.3550 mm): PTH pad d6 [Net-(D1-Padd6)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 48.2750 mm): PTH pad d8 [Net-(D1-Padd8)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 43.1950 mm): PTH pad d10 [Net-(D1-Padd10)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 33.0350 mm): PTH pad d14 [Net-(D1-Padd14)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 27.9550 mm): PTH pad d16 [Net-(D1-Padd16)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 22.8750 mm): PTH pad d18 [unconnected-(D1-Padd18)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 17.7950 mm): PTH pad d20 [Net-(D1-Padd20)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 149.8750 mm): PTH pad b8 [Net-(D1-Padb8)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 144.7950 mm): PTH pad b10 [unconnected-(D1-Padb10)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 160.0350 mm): PTH pad b4 [Net-(D1-Padb4)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 154.9550 mm): PTH pad b6 [Net-(D1-Padb6)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 139.7150 mm): PTH pad b12 [unconnected-(D1-Padb12)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 134.6350 mm): PTH pad b14 [Net-(D1-Padb14)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 129.5550 mm): PTH pad b16 [Net-(D1-Padb16)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 124.4750 mm): PTH pad b18 [Net-(D1-Padb18)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 114.3150 mm): PTH pad c2 [Net-(D1-Padc2)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 119.3950 mm): PTH pad b20 [Net-(D1-Padb20)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 93.9950 mm): PTH pad c10 [Net-(D1-Padc10)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
+    @(5.2900 mm, 88.9150 mm): PTH pad c12 [Net-(D1-Padc12)] of D1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5.0000 mm, 5.0000 mm): Reference field of REF**
+    @(5.0000 mm, 5.0000 mm): NPTH pad of REF**
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.4640 mm, 86.9870 mm): Reference field of K70
+    @(27.9975 mm, 85.6600 mm): PTH pad 2 [Net-(D133-A)] of D133
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5.0000 mm, 228.3500 mm): Reference field of REF**
+    @(5.0000 mm, 228.3500 mm): NPTH pad of REF**
+
+** Found 0 unconnected pads **
+
+** Found 3 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(5.0000 mm, 5.0000 mm): Footprint REF**
+    @(5.0000 mm, 228.3500 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(5.0000 mm, 228.3500 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(5.0000 mm, 5.0000 mm): Footprint REF**
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
