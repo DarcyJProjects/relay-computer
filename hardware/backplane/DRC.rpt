@@ -1,0 +1,414 @@
+** Drc report for backplane.kicad_pcb **
+** Created on 2026-12-01T10:05:06 **
+** Report includes: Errors, Warnings **
+
+** Found 40 DRC violations **
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(109.2000 mm, 128.6750 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(185.4000 mm, 128.6750 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(33.0000 mm, 128.6750 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(33.0000 mm, 247.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(109.2000 mm, 247.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(185.4000 mm, 247.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(185.4000 mm, 10.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(33.0000 mm, 10.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(45.7000 mm, 13.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(172.7000 mm, 252.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(71.1000 mm, 5.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(121.9000 mm, 13.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(172.7000 mm, 244.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(172.7000 mm, 5.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(20.3000 mm, 13.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(45.7000 mm, 252.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(121.9000 mm, 5.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(121.9000 mm, 252.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(96.5000 mm, 252.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(45.7000 mm, 244.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(198.1000 mm, 252.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(198.1000 mm, 244.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(96.5000 mm, 244.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(20.3000 mm, 5.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(147.3000 mm, 252.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(45.7000 mm, 5.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(147.3000 mm, 5.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(147.3000 mm, 13.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(147.3000 mm, 244.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(96.5000 mm, 13.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(96.5000 mm, 5.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(198.1000 mm, 5.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(121.9000 mm, 244.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(71.1000 mm, 13.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(71.1000 mm, 244.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(20.3000 mm, 252.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(20.3000 mm, 244.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(198.1000 mm, 13.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(172.7000 mm, 13.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(71.1000 mm, 252.3500 mm): PTH pad [<no net>] of 
+
+** Found 0 unconnected pads **
+
+** Found 79 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(185.4000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(33.0000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(33.0000 mm, 247.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(109.2000 mm, 247.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(185.4000 mm, 247.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(185.4000 mm, 10.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(33.0000 mm, 10.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(172.7000 mm, 252.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(71.1000 mm, 5.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(121.9000 mm, 13.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(172.7000 mm, 244.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(172.7000 mm, 5.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(20.3000 mm, 13.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(45.7000 mm, 252.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(121.9000 mm, 5.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(121.9000 mm, 252.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(96.5000 mm, 252.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(45.7000 mm, 244.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(198.1000 mm, 252.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(198.1000 mm, 244.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(96.5000 mm, 244.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(20.3000 mm, 5.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(147.3000 mm, 252.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(45.7000 mm, 5.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(147.3000 mm, 5.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(147.3000 mm, 13.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(147.3000 mm, 244.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(96.5000 mm, 13.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(96.5000 mm, 5.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(198.1000 mm, 5.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(121.9000 mm, 244.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(71.1000 mm, 13.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(71.1000 mm, 244.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(20.3000 mm, 252.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(20.3000 mm, 244.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(198.1000 mm, 13.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(172.7000 mm, 13.0000 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(71.1000 mm, 252.3500 mm): Footprint <no reference designator>
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(185.4000 mm, 128.6750 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(33.0000 mm, 128.6750 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(33.0000 mm, 247.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(109.2000 mm, 247.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(185.4000 mm, 247.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(185.4000 mm, 10.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(33.0000 mm, 10.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(172.7000 mm, 252.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(71.1000 mm, 5.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(121.9000 mm, 13.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(172.7000 mm, 244.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(172.7000 mm, 5.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(20.3000 mm, 13.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(45.7000 mm, 252.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(121.9000 mm, 5.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(121.9000 mm, 252.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(96.5000 mm, 252.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(45.7000 mm, 244.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(198.1000 mm, 252.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(198.1000 mm, 244.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(96.5000 mm, 244.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(20.3000 mm, 5.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(147.3000 mm, 252.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(45.7000 mm, 5.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(147.3000 mm, 5.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(147.3000 mm, 13.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(147.3000 mm, 244.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(96.5000 mm, 13.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(96.5000 mm, 5.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(198.1000 mm, 5.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(121.9000 mm, 244.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(71.1000 mm, 13.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(71.1000 mm, 244.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(20.3000 mm, 252.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(20.3000 mm, 244.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(198.1000 mm, 13.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(172.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(71.1000 mm, 252.3500 mm): Footprint <no reference designator>
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
