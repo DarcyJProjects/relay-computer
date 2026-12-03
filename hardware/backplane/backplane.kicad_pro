@@ -558,7 +558,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../../fabrication test outputs/backplane/",
+      "plot": "fabrication_files/",
       "specctra_dsn": "",
       "step": "backplane.step",
       "vrml": ""
@@ -695,7 +695,7 @@
         "uuid": "c8c762ae-9df7-4fd4-a410-9e77345b1776"
       }
     ],
-    "used_designators": "#PWR4-32,#PWR73-104,J1-26,C1-16,F1-8",
+    "used_designators": "#PWR4-32,#PWR73-104,#FLG1-2,J1-26,C1-16,F1-8",
     "variants": []
   },
   "sheets": [

@@ -1,32 +1,8 @@
 ** Drc report for backplane.kicad_pcb **
-** Created on 2026-12-01T10:05:06 **
+** Created on 2026-12-01T15:51:00 **
 ** Report includes: Errors, Warnings **
 
-** Found 40 DRC violations **
-[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
-    Local override; warning
-    @(109.2000 mm, 128.6750 mm): PTH pad [<no net>] of 
-[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
-    Local override; warning
-    @(185.4000 mm, 128.6750 mm): PTH pad [<no net>] of 
-[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
-    Local override; warning
-    @(33.0000 mm, 128.6750 mm): PTH pad [<no net>] of 
-[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
-    Local override; warning
-    @(33.0000 mm, 247.3500 mm): PTH pad [<no net>] of 
-[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
-    Local override; warning
-    @(109.2000 mm, 247.3500 mm): PTH pad [<no net>] of 
-[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
-    Local override; warning
-    @(185.4000 mm, 247.3500 mm): PTH pad [<no net>] of 
-[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
-    Local override; warning
-    @(185.4000 mm, 10.0000 mm): PTH pad [<no net>] of 
-[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
-    Local override; warning
-    @(33.0000 mm, 10.0000 mm): PTH pad [<no net>] of 
+** Found 162 DRC violations **
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
     @(45.7000 mm, 13.0000 mm): PTH pad [<no net>] of 
@@ -56,7 +32,13 @@
     @(121.9000 mm, 5.0000 mm): PTH pad [<no net>] of 
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
+    @(33.0000 mm, 247.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
     @(121.9000 mm, 252.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(33.0000 mm, 10.0000 mm): PTH pad [<no net>] of 
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
     @(96.5000 mm, 252.3500 mm): PTH pad [<no net>] of 
@@ -80,10 +62,16 @@
     @(147.3000 mm, 252.3500 mm): PTH pad [<no net>] of 
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
+    @(109.2000 mm, 247.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
     @(45.7000 mm, 5.0000 mm): PTH pad [<no net>] of 
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
     @(147.3000 mm, 5.0000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(185.4000 mm, 128.6750 mm): PTH pad [<no net>] of 
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
     @(147.3000 mm, 13.0000 mm): PTH pad [<no net>] of 
@@ -101,6 +89,9 @@
     @(198.1000 mm, 5.0000 mm): PTH pad [<no net>] of 
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
+    @(109.2000 mm, 128.6750 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
     @(121.9000 mm, 244.3500 mm): PTH pad [<no net>] of 
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
@@ -108,6 +99,9 @@
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
     @(71.1000 mm, 244.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(185.4000 mm, 247.3500 mm): PTH pad [<no net>] of 
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
     @(20.3000 mm, 252.3500 mm): PTH pad [<no net>] of 
@@ -123,190 +117,659 @@
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
     @(71.1000 mm, 252.3500 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(33.0000 mm, 128.6750 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(185.4000 mm, 10.0000 mm): PTH pad [<no net>] of 
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(154.7500 mm, 108.0000 mm): Segment on B.Silkscreen
+    @(150.9500 mm, 27.2200 mm): 3 column table
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(161.0000 mm, 108.0000 mm): Segment on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(166.5000 mm, 108.0000 mm): Segment on B.Silkscreen
+    @(150.9500 mm, 27.2200 mm): 3 column table
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.0000 mm, 108.5000 mm): Segment on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 159.2300 mm): PTH pad 1 [R1_2] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 156.6900 mm): PTH pad 3 [LDR] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 154.1500 mm): PTH pad 5 [BUSB1] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 151.6100 mm): PTH pad 7 [R1_0] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 149.0700 mm): PTH pad 9 [ALU_OUT7] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 146.5300 mm): PTH pad 11 [BUSA7] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 143.9900 mm): PTH pad 13 [R0_6] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 141.4500 mm): PTH pad 15 [ALU_OUT5] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 138.9100 mm): PTH pad 17 [BUSA5] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 136.3700 mm): PTH pad 19 [R0_4] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 133.8300 mm): PTH pad 21 [ALU_OUT3] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 131.2900 mm): PTH pad 23 [BUSA3] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 128.7500 mm): PTH pad 25 [R0_2] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 126.2100 mm): PTH pad 27 [ALU_OUT1] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 123.6700 mm): PTH pad 29 [BUSA1] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 121.1300 mm): PTH pad 31 [R0_0] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 118.5900 mm): PTH pad 33 [unconnected-(J19-Pin_33-Pad33)] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 116.0500 mm): PTH pad 35 [unconnected-(J19-Pin_35-Pad35)] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 113.5100 mm): PTH pad 37 [unconnected-(J19-Pin_37-Pad37)] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 110.9700 mm): PTH pad 39 [unconnected-(J19-Pin_39-Pad39)] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 108.4300 mm): PTH pad 41 [unconnected-(J19-Pin_41-Pad41)] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 105.8900 mm): PTH pad 43 [c32] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 103.3500 mm): PTH pad 45 [BUSC7] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(-0.7506 mm, 97.0000 mm): 2 column table
+    @(-1.0000 mm, 100.8100 mm): PTH pad 47 [DDB7] of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 30.8850 mm): PTH pad a2 [+24V] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 33.4250 mm): PTH pad a3 [+24V] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 35.9650 mm): PTH pad a4 [unconnected-(J9A-Pin_a4-Pada4)] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 38.5050 mm): PTH pad a5 [GND] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 41.0450 mm): PTH pad a6 [GND] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 43.5850 mm): PTH pad a7 [GND] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 46.1250 mm): PTH pad a8 [unconnected-(J9A-Pin_a8-Pada8)] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 48.6650 mm): PTH pad a9 [a9] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 51.2050 mm): PTH pad a10 [a10] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 53.7450 mm): PTH pad a11 [a11] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 56.2850 mm): PTH pad a12 [a12] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 58.8250 mm): PTH pad a13 [T0] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 61.3650 mm): PTH pad a14 [T1] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 63.9050 mm): PTH pad a15 [T2] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 66.4450 mm): PTH pad a16 [RESET] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 68.9850 mm): PTH pad a17 [PC_RESET] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 71.5250 mm): PTH pad a18 [BRANCH_ENABLE] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 74.0650 mm): PTH pad a19 [PROGRAM] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 79.1450 mm): PTH pad a21 [DATA_WRITE] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 81.6850 mm): PTH pad a22 [CODERAM_EN] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 84.2250 mm): PTH pad a23 [CODE_WRITE] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 76.6050 mm): PTH pad a20 [DATARAM_EN] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 86.7650 mm): PTH pad a24 [HALT] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 91.8450 mm): PTH pad a26 [BUSC1] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 94.3850 mm): PTH pad a27 [BUSC2] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 96.9250 mm): PTH pad a28 [BUSC3] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 89.3050 mm): PTH pad a25 [BUSC0] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 99.4650 mm): PTH pad a29 [BUSC4] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 102.0050 mm): PTH pad a30 [BUSC5] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 104.5450 mm): PTH pad a31 [BUSC6] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 27.2200 mm): 3 column table
+    @(170.4600 mm, 107.0850 mm): PTH pad a32 [BUSC7] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 152.8050 mm): PTH pad a2 [BUSA1] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 155.3450 mm): PTH pad a3 [BUSA2] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 157.8850 mm): PTH pad a4 [BUSA3] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 173.1250 mm): PTH pad a10 [BUSB1] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 208.6850 mm): PTH pad a24 [ALU_RESA7] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 211.2250 mm): PTH pad a25 [ALU_RESB0] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 213.7650 mm): PTH pad a26 [ALU_RESB1] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 206.1450 mm): PTH pad a23 [ALU_RESA6] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 216.3050 mm): PTH pad a27 [ALU_RESB2] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 193.4450 mm): PTH pad a18 [ALU_RESA1] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 195.9850 mm): PTH pad a19 [ALU_RESA2] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 198.5250 mm): PTH pad a20 [ALU_RESA3] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 201.0650 mm): PTH pad a21 [ALU_RESA4] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 203.6050 mm): PTH pad a22 [ALU_RESA5] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 162.9650 mm): PTH pad a6 [BUSA5] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 165.5050 mm): PTH pad a7 [BUSA6] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 168.0450 mm): PTH pad a8 [BUSA7] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 160.4250 mm): PTH pad a5 [BUSA4] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 170.5850 mm): PTH pad a9 [BUSB0] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 175.6650 mm): PTH pad a11 [BUSB2] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 178.2050 mm): PTH pad a12 [BUSB3] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 180.7450 mm): PTH pad a13 [BUSB4] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 188.3650 mm): PTH pad a16 [BUSB7] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 190.9050 mm): PTH pad a17 [ALU_RESA0] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 183.2850 mm): PTH pad a14 [BUSB5] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 185.8250 mm): PTH pad a15 [BUSB6] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 157.8850 mm): PTH pad c4 [ALU_OUT3] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 152.8050 mm): PTH pad c2 [ALU_OUT1] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 155.3450 mm): PTH pad c3 [ALU_OUT2] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 165.5050 mm): PTH pad c7 [ALU_OUT6] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 160.4250 mm): PTH pad c5 [ALU_OUT4] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 162.9650 mm): PTH pad c6 [ALU_OUT5] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 168.0450 mm): PTH pad c8 [ALU_OUT7] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 170.5850 mm): PTH pad c9 [LDI] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 178.2050 mm): PTH pad c12 [ADDI] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 190.9050 mm): PTH pad c17 [ADD] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 173.1250 mm): PTH pad c10 [LDR] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 175.6650 mm): PTH pad c11 [STR] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 180.7450 mm): PTH pad c13 [ANDI] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 183.2850 mm): PTH pad c14 [CMPI] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 185.8250 mm): PTH pad c15 [BR] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 188.3650 mm): PTH pad c16 [EXT] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 229.0050 mm): PTH pad a32 [ALU_RESB7] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 221.3850 mm): PTH pad a29 [ALU_RESB4] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 223.9250 mm): PTH pad a30 [ALU_RESB5] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 226.4650 mm): PTH pad a31 [ALU_RESB6] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(170.4600 mm, 218.8450 mm): PTH pad a28 [ALU_RESB3] of J10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 198.5250 mm): PTH pad c20 [OR] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 211.2250 mm): PTH pad c25 [CMP] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 193.4450 mm): PTH pad c18 [SUB] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 195.9850 mm): PTH pad c19 [AND] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 201.0650 mm): PTH pad c21 [XOR] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 203.6050 mm): PTH pad c22 [SHL] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 206.1450 mm): PTH pad c23 [SHR] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 208.6850 mm): PTH pad c24 [NOT] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 213.7650 mm): PTH pad c26 [MOV] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 216.3050 mm): PTH pad c27 [LDR_IND] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 223.9250 mm): PTH pad c30 [ZF] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 218.8450 mm): PTH pad c28 [STR_IND] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 221.3850 mm): PTH pad c29 [JMP_IND] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 226.4650 mm): PTH pad c31 [REG_WRITE] of J12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7022 mm, 149.0000 mm): 3 column table
+    @(150.1400 mm, 229.0050 mm): PTH pad c32 [ALU_OUT_EN] of J12
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(106.5000 mm, 19.0000 mm): PCB text '+' on B.Silkscreen
 
 ** Found 0 unconnected pads **
 
-** Found 79 Footprint errors **
-[duplicate_footprints]: Duplicate footprints
-    Local override; warning
-    @(185.4000 mm, 128.6750 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
-[duplicate_footprints]: Duplicate footprints
-    Local override; warning
-    @(33.0000 mm, 128.6750 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
-[duplicate_footprints]: Duplicate footprints
-    Local override; warning
-    @(33.0000 mm, 247.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
-[duplicate_footprints]: Duplicate footprints
-    Local override; warning
-    @(109.2000 mm, 247.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
-[duplicate_footprints]: Duplicate footprints
-    Local override; warning
-    @(185.4000 mm, 247.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
-[duplicate_footprints]: Duplicate footprints
-    Local override; warning
-    @(185.4000 mm, 10.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
-[duplicate_footprints]: Duplicate footprints
-    Local override; warning
-    @(33.0000 mm, 10.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
-[duplicate_footprints]: Duplicate footprints
-    Local override; warning
-    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+** Found 80 Footprint errors **
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(172.7000 mm, 252.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(71.1000 mm, 5.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(121.9000 mm, 13.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(172.7000 mm, 244.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(172.7000 mm, 5.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(20.3000 mm, 13.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(45.7000 mm, 252.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(121.9000 mm, 5.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(33.0000 mm, 247.3500 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(121.9000 mm, 252.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(33.0000 mm, 10.0000 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(96.5000 mm, 252.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(45.7000 mm, 244.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(198.1000 mm, 252.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(198.1000 mm, 244.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(96.5000 mm, 244.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(20.3000 mm, 5.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(147.3000 mm, 252.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(109.2000 mm, 247.3500 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(45.7000 mm, 5.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(147.3000 mm, 5.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(185.4000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(147.3000 mm, 13.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(147.3000 mm, 244.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(96.5000 mm, 13.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(96.5000 mm, 5.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(198.1000 mm, 5.0000 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
     @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(121.9000 mm, 244.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(71.1000 mm, 13.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(71.1000 mm, 244.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(185.4000 mm, 247.3500 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(20.3000 mm, 252.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(20.3000 mm, 244.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(198.1000 mm, 13.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(172.7000 mm, 13.0000 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(71.1000 mm, 252.3500 mm): Footprint <no reference designator>
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
-[extra_footprint]: Extra footprint
-    Local override; warning
-    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
-[extra_footprint]: Extra footprint
-    Local override; warning
-    @(185.4000 mm, 128.6750 mm): Footprint <no reference designator>
-[extra_footprint]: Extra footprint
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(33.0000 mm, 128.6750 mm): Footprint <no reference designator>
-[extra_footprint]: Extra footprint
-    Local override; warning
-    @(33.0000 mm, 247.3500 mm): Footprint <no reference designator>
-[extra_footprint]: Extra footprint
-    Local override; warning
-    @(109.2000 mm, 247.3500 mm): Footprint <no reference designator>
-[extra_footprint]: Extra footprint
-    Local override; warning
-    @(185.4000 mm, 247.3500 mm): Footprint <no reference designator>
-[extra_footprint]: Extra footprint
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
     Local override; warning
     @(185.4000 mm, 10.0000 mm): Footprint <no reference designator>
-[extra_footprint]: Extra footprint
-    Local override; warning
-    @(33.0000 mm, 10.0000 mm): Footprint <no reference designator>
+    @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
 [extra_footprint]: Extra footprint
     Local override; warning
     @(45.7000 mm, 13.0000 mm): Footprint <no reference designator>
@@ -336,7 +799,13 @@
     @(121.9000 mm, 5.0000 mm): Footprint <no reference designator>
 [extra_footprint]: Extra footprint
     Local override; warning
+    @(33.0000 mm, 247.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
     @(121.9000 mm, 252.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(33.0000 mm, 10.0000 mm): Footprint <no reference designator>
 [extra_footprint]: Extra footprint
     Local override; warning
     @(96.5000 mm, 252.3500 mm): Footprint <no reference designator>
@@ -360,10 +829,19 @@
     @(147.3000 mm, 252.3500 mm): Footprint <no reference designator>
 [extra_footprint]: Extra footprint
     Local override; warning
+    @(109.2000 mm, 247.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
     @(45.7000 mm, 5.0000 mm): Footprint <no reference designator>
 [extra_footprint]: Extra footprint
     Local override; warning
+    @(98.0000 mm, 128.3151 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
     @(147.3000 mm, 5.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(185.4000 mm, 128.6750 mm): Footprint <no reference designator>
 [extra_footprint]: Extra footprint
     Local override; warning
     @(147.3000 mm, 13.0000 mm): Footprint <no reference designator>
@@ -381,6 +859,9 @@
     @(198.1000 mm, 5.0000 mm): Footprint <no reference designator>
 [extra_footprint]: Extra footprint
     Local override; warning
+    @(109.2000 mm, 128.6750 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
     @(121.9000 mm, 244.3500 mm): Footprint <no reference designator>
 [extra_footprint]: Extra footprint
     Local override; warning
@@ -388,6 +869,9 @@
 [extra_footprint]: Extra footprint
     Local override; warning
     @(71.1000 mm, 244.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(185.4000 mm, 247.3500 mm): Footprint <no reference designator>
 [extra_footprint]: Extra footprint
     Local override; warning
     @(20.3000 mm, 252.3500 mm): Footprint <no reference designator>
@@ -403,6 +887,12 @@
 [extra_footprint]: Extra footprint
     Local override; warning
     @(71.1000 mm, 252.3500 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(33.0000 mm, 128.6750 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(185.4000 mm, 10.0000 mm): Footprint <no reference designator>
 
 ** Ignored checks **
     - Footprint has no courtyard defined

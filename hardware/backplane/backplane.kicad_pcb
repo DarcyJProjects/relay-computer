@@ -123,7 +123,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../../fabrication test outputs/backplane/")
+			(outputdirectory "fabrication_files/")
 		)
 	)
 	(footprint ""
@@ -846,7 +846,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J3A-Pin_a4-Pada4)")
 			(pinfunction "Pin_a4_a4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "95a5fd9a-0f75-4698-ae95-ba7fd9d3be86")
 		)
 		(pad "a5" thru_hole circle
@@ -890,7 +890,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J3A-Pin_a8-Pada8)")
 			(pinfunction "Pin_a8_a8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "f3e5acc1-853c-488f-9931-48d2e7ad2fb5")
 		)
 		(pad "a9" thru_hole circle
@@ -1198,7 +1198,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J3B-Pin_b4-Padb4)")
 			(pinfunction "Pin_b4_b4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "9d638726-4098-4543-90c0-265de5ee7231")
 		)
 		(pad "b5" thru_hole circle
@@ -1242,7 +1242,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J3B-Pin_b8-Padb8)")
 			(pinfunction "Pin_b8_b8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "518d818b-b18c-4217-9e60-fe9d4fa1c939")
 		)
 		(pad "b9" thru_hole circle
@@ -1550,7 +1550,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J3C-Pin_c4-Padc4)")
 			(pinfunction "Pin_c4_c4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "d2f95d35-f071-4336-a317-d1c7bbc062b1")
 		)
 		(pad "c5" thru_hole circle
@@ -1594,7 +1594,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J3C-Pin_c8-Padc8)")
 			(pinfunction "Pin_c8_c8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "600bb066-e403-4aae-89b8-3a2c5b1c8b9c")
 		)
 		(pad "c9" thru_hole circle
@@ -2420,7 +2420,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J7A-Pin_a4-Pada4)")
 			(pinfunction "Pin_a4_a4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "31d40e5b-0b64-41a7-8bcb-17b8b5740d8f")
 		)
 		(pad "a5" thru_hole circle
@@ -2464,7 +2464,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J7A-Pin_a8-Pada8)")
 			(pinfunction "Pin_a8_a8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "8db25ce5-f73b-4332-ba2f-78b7b28b6028")
 		)
 		(pad "a9" thru_hole circle
@@ -2772,7 +2772,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J7B-Pin_b4-Padb4)")
 			(pinfunction "Pin_b4_b4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "cce15411-d56d-474c-b6ec-c92b38ca06fb")
 		)
 		(pad "b5" thru_hole circle
@@ -2816,7 +2816,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J7B-Pin_b8-Padb8)")
 			(pinfunction "Pin_b8_b8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "0e04e118-7617-43db-a33c-5d972b2bdce9")
 		)
 		(pad "b9" thru_hole circle
@@ -3124,7 +3124,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J7C-Pin_c4-Padc4)")
 			(pinfunction "Pin_c4_c4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "7a2aa36d-6342-490c-9656-495d70943603")
 		)
 		(pad "c5" thru_hole circle
@@ -3168,7 +3168,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J7C-Pin_c8-Padc8)")
 			(pinfunction "Pin_c8_c8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "9dcb53a0-19c0-4fa1-a82a-c13994aa7862")
 		)
 		(pad "c9" thru_hole circle
@@ -5131,7 +5131,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J1A-Pin_a4-Pada4)")
 			(pinfunction "Pin_a4_a4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "482bb9f0-f1b4-48e0-8f6f-5fd15ce7946a")
 		)
 		(pad "a5" thru_hole circle
@@ -5175,7 +5175,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J1A-Pin_a8-Pada8)")
 			(pinfunction "Pin_a8_a8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "73c81b7b-1efb-4b06-b565-f97fce71880b")
 		)
 		(pad "a9" thru_hole circle
@@ -5483,7 +5483,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J1B-Pin_b4-Padb4)")
 			(pinfunction "Pin_b4_b4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "f6f9f3fb-1f71-41ca-9298-46de3f7425f7")
 		)
 		(pad "b5" thru_hole circle
@@ -5527,7 +5527,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J1B-Pin_b8-Padb8)")
 			(pinfunction "Pin_b8_b8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "81111237-af9e-4f01-ad39-232cc7651ce3")
 		)
 		(pad "b9" thru_hole circle
@@ -5835,7 +5835,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J1C-Pin_c4-Padc4)")
 			(pinfunction "Pin_c4_c4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "5632de7b-ce73-4e4d-bd23-18a32832a230")
 		)
 		(pad "c5" thru_hole circle
@@ -5879,7 +5879,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J1C-Pin_c8-Padc8)")
 			(pinfunction "Pin_c8_c8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "3de040d1-fa43-4769-bfd2-18e5f4a65264")
 		)
 		(pad "c9" thru_hole circle
@@ -8570,7 +8570,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J13A-Pin_a4-Pada4)")
 			(pinfunction "Pin_a4_a4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "17c84375-284e-48b0-8b92-80b2e9b8d21c")
 		)
 		(pad "a5" thru_hole circle
@@ -8614,7 +8614,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J13A-Pin_a8-Pada8)")
 			(pinfunction "Pin_a8_a8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "8678f153-2a81-4f09-8cf4-13f659a00df5")
 		)
 		(pad "a9" thru_hole circle
@@ -8922,7 +8922,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J13B-Pin_b4-Padb4)")
 			(pinfunction "Pin_b4_b4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "d259ef39-a105-4976-9944-9de4d94fef44")
 		)
 		(pad "b5" thru_hole circle
@@ -8966,7 +8966,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J13B-Pin_b8-Padb8)")
 			(pinfunction "Pin_b8_b8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "7f8715b4-6bee-4032-9be5-55ed70f43e64")
 		)
 		(pad "b9" thru_hole circle
@@ -9274,7 +9274,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J13C-Pin_c4-Padc4)")
 			(pinfunction "Pin_c4_c4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "39ddb057-fd44-45be-9575-143daa0be236")
 		)
 		(pad "c5" thru_hole circle
@@ -9318,7 +9318,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J13C-Pin_c8-Padc8)")
 			(pinfunction "Pin_c8_c8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "561dc27d-0916-4492-91f9-df35198b3689")
 		)
 		(pad "c9" thru_hole circle
@@ -11835,7 +11835,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_33-Pad33)")
 			(pinfunction "Pin_33_33")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "3cb3c083-8fbb-4af1-9c7e-5d40654f9375")
 		)
 		(pad "34" thru_hole circle
@@ -11846,7 +11846,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_34-Pad34)")
 			(pinfunction "Pin_34_34")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "90d7aed2-20a3-4b07-8a1b-5d820a11eca0")
 		)
 		(pad "35" thru_hole circle
@@ -11857,7 +11857,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_35-Pad35)")
 			(pinfunction "Pin_35_35")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "9c3313c3-07ed-49a3-9d69-7e3b0404cda3")
 		)
 		(pad "36" thru_hole circle
@@ -11868,7 +11868,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_36-Pad36)")
 			(pinfunction "Pin_36_36")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "d8008c40-4f76-4532-9dda-5f6dfaf1fd9b")
 		)
 		(pad "37" thru_hole circle
@@ -11879,7 +11879,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_37-Pad37)")
 			(pinfunction "Pin_37_37")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "8e1dbf8d-b349-425a-b0dd-186b0bd795b7")
 		)
 		(pad "38" thru_hole circle
@@ -11890,7 +11890,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_38-Pad38)")
 			(pinfunction "Pin_38_38")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "451a2e18-e83d-43ce-b838-f156e33884cc")
 		)
 		(pad "39" thru_hole circle
@@ -11901,7 +11901,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_39-Pad39)")
 			(pinfunction "Pin_39_39")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "7e6c9dd0-4d2a-41cd-94c6-cf48a63fe931")
 		)
 		(pad "40" thru_hole circle
@@ -11912,7 +11912,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_40-Pad40)")
 			(pinfunction "Pin_40_40")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "6dcf4810-b05b-41f1-b029-7061f6564b18")
 		)
 		(pad "41" thru_hole circle
@@ -11923,7 +11923,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_41-Pad41)")
 			(pinfunction "Pin_41_41")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "3aebfac9-4bd6-46ed-9360-2a1159867a07")
 		)
 		(pad "42" thru_hole circle
@@ -11934,7 +11934,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J19-Pin_42-Pad42)")
 			(pinfunction "Pin_42_42")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "7f095ac5-3612-470d-b532-c458080705a0")
 		)
 		(pad "43" thru_hole circle
@@ -13605,7 +13605,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J5A-Pin_a4-Pada4)")
 			(pinfunction "Pin_a4_a4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "c522ba0a-381b-43ab-aea1-a6fe198470a9")
 		)
 		(pad "a5" thru_hole circle
@@ -13649,7 +13649,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J5A-Pin_a8-Pada8)")
 			(pinfunction "Pin_a8_a8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "82b2c288-5df8-40d6-b9b6-d2611af99d64")
 		)
 		(pad "a9" thru_hole circle
@@ -13957,7 +13957,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J5B-Pin_b4-Padb4)")
 			(pinfunction "Pin_b4_b4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "b87ee0be-6f09-4fb3-9e0d-84e34af89ca0")
 		)
 		(pad "b5" thru_hole circle
@@ -14001,7 +14001,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J5B-Pin_b8-Padb8)")
 			(pinfunction "Pin_b8_b8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "adaa2e0b-7c83-4db7-8a7f-f80090e151fe")
 		)
 		(pad "b9" thru_hole circle
@@ -14309,7 +14309,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J5C-Pin_c4-Padc4)")
 			(pinfunction "Pin_c4_c4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "bbd2695d-5651-4623-a936-9ed7c4d7ee98")
 		)
 		(pad "c5" thru_hole circle
@@ -14353,7 +14353,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J5C-Pin_c8-Padc8)")
 			(pinfunction "Pin_c8_c8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "60ca0fa0-3486-4706-9c3e-4005e22b53cf")
 		)
 		(pad "c9" thru_hole circle
@@ -23243,7 +23243,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J15A-Pin_a4-Pada4)")
 			(pinfunction "Pin_a4_a4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "1c13ae7a-e2ff-41b5-8050-570756caf72f")
 		)
 		(pad "a5" thru_hole circle
@@ -23287,7 +23287,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J15A-Pin_a8-Pada8)")
 			(pinfunction "Pin_a8_a8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "d6f0448c-fc00-47e6-82aa-b030b86cfaf7")
 		)
 		(pad "a9" thru_hole circle
@@ -23595,7 +23595,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J15B-Pin_b4-Padb4)")
 			(pinfunction "Pin_b4_b4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "f967091f-99b5-4d5c-bb72-1c7106a5f62a")
 		)
 		(pad "b5" thru_hole circle
@@ -23639,7 +23639,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J15B-Pin_b8-Padb8)")
 			(pinfunction "Pin_b8_b8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "d5367680-8ed7-4ed0-8955-4a7d2103d2cf")
 		)
 		(pad "b9" thru_hole circle
@@ -23947,7 +23947,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J15C-Pin_c4-Padc4)")
 			(pinfunction "Pin_c4_c4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "e66af65b-cd00-49e6-96ce-1c94b3d7b261")
 		)
 		(pad "c5" thru_hole circle
@@ -23991,7 +23991,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J15C-Pin_c8-Padc8)")
 			(pinfunction "Pin_c8_c8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "72d8575c-e021-4574-95be-b6d7edd17963")
 		)
 		(pad "c9" thru_hole circle
@@ -25194,7 +25194,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J9A-Pin_a4-Pada4)")
 			(pinfunction "Pin_a4_a4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "4a4c39aa-1065-4188-add2-7553633891d9")
 		)
 		(pad "a5" thru_hole circle
@@ -25238,7 +25238,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J9A-Pin_a8-Pada8)")
 			(pinfunction "Pin_a8_a8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "9e85a404-4fab-42fa-a319-0840897de597")
 		)
 		(pad "a9" thru_hole circle
@@ -25546,7 +25546,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J9B-Pin_b4-Padb4)")
 			(pinfunction "Pin_b4_b4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "f5a9ab9e-7750-436b-8a54-b6c983cf88b2")
 		)
 		(pad "b5" thru_hole circle
@@ -25590,7 +25590,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J9B-Pin_b8-Padb8)")
 			(pinfunction "Pin_b8_b8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "88e574af-13f7-4739-afeb-9c0ed3863316")
 		)
 		(pad "b9" thru_hole circle
@@ -25898,7 +25898,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J9C-Pin_c4-Padc4)")
 			(pinfunction "Pin_c4_c4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "af39acda-d32f-4004-bf5e-db197b030de8")
 		)
 		(pad "c5" thru_hole circle
@@ -25942,7 +25942,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J9C-Pin_c8-Padc8)")
 			(pinfunction "Pin_c8_c8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "1db79ec5-5179-4d69-a7b9-0be28bfc3549")
 		)
 		(pad "c9" thru_hole circle
@@ -27116,7 +27116,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J11A-Pin_a4-Pada4)")
 			(pinfunction "Pin_a4_a4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "964b08e0-beb8-492b-a3c6-1e3a1296a3ee")
 		)
 		(pad "a5" thru_hole circle
@@ -27160,7 +27160,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J11A-Pin_a8-Pada8)")
 			(pinfunction "Pin_a8_a8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "6ad816eb-b73d-42e8-9506-e67a2c4f5da9")
 		)
 		(pad "a9" thru_hole circle
@@ -27468,7 +27468,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J11B-Pin_b4-Padb4)")
 			(pinfunction "Pin_b4_b4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "51b59385-21c0-4f3e-a0a6-80d77b1501c8")
 		)
 		(pad "b5" thru_hole circle
@@ -27512,7 +27512,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J11B-Pin_b8-Padb8)")
 			(pinfunction "Pin_b8_b8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "3441d6e3-ab1b-4121-ae11-3b7a796ed11a")
 		)
 		(pad "b9" thru_hole circle
@@ -27820,7 +27820,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J11C-Pin_c4-Padc4)")
 			(pinfunction "Pin_c4_c4")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "78eed54b-fcd9-48d0-91ae-620e4dfd6ed0")
 		)
 		(pad "c5" thru_hole circle
@@ -27864,7 +27864,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J11C-Pin_c8-Padc8)")
 			(pinfunction "Pin_c8_c8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "a39583c2-9493-4a72-ad61-a29cfef3e2e3")
 		)
 		(pad "c9" thru_hole circle
@@ -32130,7 +32130,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_33-Pad33)")
 			(pinfunction "Pin_33_33")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "81e555e2-0950-4004-a9db-57d51c32222a")
 		)
 		(pad "34" thru_hole circle
@@ -32141,7 +32141,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_34-Pad34)")
 			(pinfunction "Pin_34_34")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "e79b4e65-98b6-41ef-abc7-5b6b5c4c0fe3")
 		)
 		(pad "35" thru_hole circle
@@ -32152,7 +32152,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_35-Pad35)")
 			(pinfunction "Pin_35_35")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "d8f52e23-8b94-4523-b09f-7ec46c670a3a")
 		)
 		(pad "36" thru_hole circle
@@ -32163,7 +32163,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_36-Pad36)")
 			(pinfunction "Pin_36_36")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "456a58c4-977f-4c68-bde3-878f427e42f5")
 		)
 		(pad "37" thru_hole circle
@@ -32174,7 +32174,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_37-Pad37)")
 			(pinfunction "Pin_37_37")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "b7b69494-1486-4e09-94ea-a86a99f6ff72")
 		)
 		(pad "38" thru_hole circle
@@ -32185,7 +32185,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_38-Pad38)")
 			(pinfunction "Pin_38_38")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "4155d433-3998-4c70-a8f6-c3076e1dcec6")
 		)
 		(pad "39" thru_hole circle
@@ -32196,7 +32196,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_39-Pad39)")
 			(pinfunction "Pin_39_39")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "dadbcc23-aa9f-4e8a-98a3-d4f5b70e27c3")
 		)
 		(pad "40" thru_hole circle
@@ -32207,7 +32207,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_40-Pad40)")
 			(pinfunction "Pin_40_40")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "77551ebb-75ad-498f-88aa-6a18ed1dfd18")
 		)
 		(pad "41" thru_hole circle
@@ -32218,7 +32218,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_41-Pad41)")
 			(pinfunction "Pin_41_41")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "f6538be0-6cff-4c4e-889e-25b349a93f26")
 		)
 		(pad "42" thru_hole circle
@@ -32229,7 +32229,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J22-Pin_42-Pad42)")
 			(pinfunction "Pin_42_42")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "90d9476a-b631-48c6-8709-92434e59ffdb")
 		)
 		(pad "43" thru_hole circle
