@@ -1,0 +1,105 @@
+** Drc report for power_distribution.kicad_pcb **
+** Created on 2026-12-01T14:42:03 **
+** Report includes: Errors, Warnings **
+
+** Found 16 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(78.1400 mm, 3.5400 mm): Segment of J10 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(93.8600 mm, 3.5400 mm): Segment of J10 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(126.5000 mm, 76.4000 mm): Reference field of J9
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(25.5000 mm, 61.0000 mm): Reference field of J3
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(58.1400 mm, 3.5400 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(73.8600 mm, 3.5400 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(25.5000 mm, 30.2000 mm): Reference field of J5
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(126.5000 mm, 61.0000 mm): Reference field of J8
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(25.5000 mm, 76.4000 mm): Reference field of J2
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(126.5000 mm, 45.6000 mm): Reference field of J7
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(126.5000 mm, 30.2000 mm): Reference field of J6
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(26.0000 mm, 3.9000 mm): Rectangle on Edge.Cuts
+    @(25.5000 mm, 45.6000 mm): Reference field of J4
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(116.0000 mm, 13.9000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(36.0000 mm, 88.9000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(116.0000 mm, 88.9000 mm): PTH pad [<no net>] of 
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(36.0000 mm, 13.9000 mm): PTH pad [<no net>] of 
+
+** Found 0 unconnected pads **
+
+** Found 8 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(36.0000 mm, 88.9000 mm): Footprint <no reference designator>
+    @(116.0000 mm, 13.9000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(116.0000 mm, 88.9000 mm): Footprint <no reference designator>
+    @(116.0000 mm, 13.9000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(36.0000 mm, 13.9000 mm): Footprint <no reference designator>
+    @(116.0000 mm, 13.9000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(48.0000 mm, 14.0000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(116.0000 mm, 13.9000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(36.0000 mm, 88.9000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(116.0000 mm, 88.9000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(36.0000 mm, 13.9000 mm): Footprint <no reference designator>
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
