@@ -1,8 +1,8 @@
 ** Drc report for card_program_counter.kicad_pcb **
-** Created on 2026-12-01T10:51:27 **
+** Created on 2026-12-01T15:51:39 **
 ** Report includes: Errors, Warnings **
 
-** Found 49 DRC violations **
+** Found 80 DRC violations **
 [padstack]: Padstack is questionable (PTH pad hole leaves no copper)
     Local override; warning
     @(2.5400 mm, 15.1750 mm): PTH pad [<no net>] of D1
@@ -14,16 +14,28 @@
     @(2.5400 mm, 218.5250 mm): PTH pad [<no net>] of D1
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
+    @(174.7865 mm, 203.8420 mm): Reference field of K60
+    @(175.3100 mm, 203.8600 mm): Segment of K60 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
     @(85.0190 mm, 63.2570 mm): Reference field of K46
     @(77.6675 mm, 63.7600 mm): Segment of K46 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(81.9225 mm, 62.5600 mm): Reference field of D103
     @(85.0190 mm, 63.2570 mm): Reference field of K46
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(174.7865 mm, 203.8420 mm): Reference field of K60
-    @(175.3100 mm, 203.8600 mm): Segment of K60 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5.0000 mm, 5.0000 mm): Reference field of REF**
+    @(5.0000 mm, 5.0000 mm): NPTH pad of REF**
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.4640 mm, 86.9870 mm): Reference field of K70
+    @(27.9975 mm, 85.6600 mm): PTH pad 2 [Net-(D133-A)] of D133
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5.0000 mm, 228.3500 mm): Reference field of REF**
+    @(5.0000 mm, 228.3500 mm): NPTH pad of REF**
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(0.2900 mm, 10.1750 mm): Rectangle of D1 on F.Silkscreen
@@ -186,30 +198,132 @@
     @(5.2900 mm, 88.9150 mm): PTH pad c12 [Net-(D1-Padc12)] of D1
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(5.0000 mm, 5.0000 mm): Reference field of REF**
-    @(5.0000 mm, 5.0000 mm): NPTH pad of REF**
+    @(181.7000 mm, 15.0700 mm): 3 column table
+    @(181.3100 mm, 85.8600 mm): PTH pad 2 [GND] of K65
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(29.4640 mm, 86.9870 mm): Reference field of K70
-    @(27.9975 mm, 85.6600 mm): PTH pad 2 [Net-(D133-A)] of D133
+    @(181.7000 mm, 15.0700 mm): 3 column table
+    @(181.3100 mm, 60.4600 mm): PTH pad 2 [GND] of K72
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(5.0000 mm, 228.3500 mm): Reference field of REF**
-    @(5.0000 mm, 228.3500 mm): NPTH pad of REF**
+    @(181.7000 mm, 15.0700 mm): 3 column table
+    @(181.3100 mm, 73.6600 mm): PTH pad 3 [/PC5] of K65
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 15.0700 mm): 3 column table
+    @(197.6197 mm, 26.1750 mm): PTH pad 1 [+24V] of C1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 15.0700 mm): 3 column table
+    @(190.5000 mm, 22.8600 mm): PTH pad 1 [+24V] of C2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 15.0700 mm): 3 column table
+    @(190.5000 mm, 27.8600 mm): PTH pad 2 [GND] of C2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 15.0700 mm): 3 column table
+    @(201.1197 mm, 26.1750 mm): PTH pad 2 [GND] of C1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 15.0700 mm): 3 column table
+    @(181.3100 mm, 48.2600 mm): PTH pad 3 [unconnected-(K72-Pad3)] of K72
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 15.0700 mm): 3 column table
+    @(201.8000 mm, 15.2400 mm): PTH pad 1 [/+24V_PREFUSE] of F1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 53.3550 mm): PCB text 'BRANCH_ENABLE' on B.Silkscreen
+    @(12.7000 mm, 53.3400 mm): PTH pad 1 [GND] of RN1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 53.3550 mm): PCB text 'BRANCH_ENABLE' on B.Silkscreen
+    @(23.6875 mm, 54.8100 mm): PTH pad 5 [/BRANCH_ENABLE] of K69
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 78.7550 mm): PCB text 'PC3' on B.Silkscreen
+    @(12.7000 mm, 78.7400 mm): PTH pad 9 [Net-(D1-Padc20)] of RN2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 83.8350 mm): PCB text 'PC2' on B.Silkscreen
+    @(12.7000 mm, 83.8200 mm): PTH pad 7 [Net-(D1-Padc16)] of RN2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 88.9150 mm): PCB text 'PC1' on B.Silkscreen
+    @(12.7000 mm, 88.9000 mm): PTH pad 5 [Net-(D1-Padc12)] of RN2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 93.9950 mm): PCB text 'PC0' on B.Silkscreen
+    @(12.7000 mm, 93.9800 mm): PTH pad 3 [Net-(D1-Padc4)] of RN2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 134.6350 mm): PCB text 'M0' on B.Silkscreen
+    @(12.7000 mm, 134.6200 mm): PTH pad 9 [Net-(D1-Padb20)] of RN4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 149.8750 mm): PCB text 'INCR5' on B.Silkscreen
+    @(12.7000 mm, 149.8600 mm): PTH pad 3 [Net-(D1-Padb4)] of RN4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 154.9550 mm): PCB text 'INCR4' on B.Silkscreen
+    @(12.7000 mm, 154.9400 mm): PTH pad 1 [GND] of RN4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 190.5150 mm): PCB text 'PCBA5' on B.Silkscreen
+    @(12.7000 mm, 190.5000 mm): PTH pad 5 [Net-(D1-Pada8)] of RN3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 195.5950 mm): PCB text 'PCBA4' on B.Silkscreen
+    @(12.7000 mm, 195.5800 mm): PTH pad 3 [Net-(D1-Pada4)] of RN3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 200.6750 mm): PCB text 'PCBA3' on B.Silkscreen
+    @(12.7000 mm, 200.6600 mm): PTH pad 1 [GND] of RN3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 33.0350 mm): PCB text 'T2' on B.Silkscreen
+    @(12.7000 mm, 33.0200 mm): PTH pad 9 [Net-(D1-Padd20)] of RN1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 43.1950 mm): PCB text 'PROGRAM' on B.Silkscreen
+    @(12.7000 mm, 43.1800 mm): PTH pad 5 [Net-(D1-Padd8)] of RN1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.4000 mm, 48.2750 mm): PCB text 'PC_RESET' on B.Silkscreen
+    @(12.7000 mm, 48.2600 mm): PTH pad 3 [unconnected-(RN1-Pad3)] of RN1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 137.1600 mm): 3 column table
+    @(181.3100 mm, 162.0600 mm): PTH pad 2 [GND] of K62
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 137.1600 mm): 3 column table
+    @(181.3100 mm, 212.8600 mm): PTH pad 2 [GND] of K60
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 137.1600 mm): 3 column table
+    @(181.3100 mm, 200.6600 mm): PTH pad 3 [/PC0] of K60
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 137.1600 mm): 3 column table
+    @(181.3100 mm, 149.8600 mm): PTH pad 3 [/PC2] of K62
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 137.1600 mm): 3 column table
+    @(181.3100 mm, 187.4600 mm): PTH pad 2 [GND] of K61
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 137.1600 mm): 3 column table
+    @(181.3100 mm, 175.2600 mm): PTH pad 3 [/PC1] of K61
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7000 mm, 137.1600 mm): 3 column table
+    @(181.3100 mm, 136.6600 mm): PTH pad 2 [GND] of K63
 
 ** Found 0 unconnected pads **
 
-** Found 3 Footprint errors **
-[duplicate_footprints]: Duplicate footprints
-    Local override; warning
-    @(5.0000 mm, 5.0000 mm): Footprint REF**
-    @(5.0000 mm, 228.3500 mm): Footprint REF**
-[extra_footprint]: Extra footprint
-    Local override; warning
-    @(5.0000 mm, 228.3500 mm): Footprint REF**
-[extra_footprint]: Extra footprint
-    Local override; warning
-    @(5.0000 mm, 5.0000 mm): Footprint REF**
+** Found 0 Footprint errors **
 
 ** Ignored checks **
     - Footprint has no courtyard defined

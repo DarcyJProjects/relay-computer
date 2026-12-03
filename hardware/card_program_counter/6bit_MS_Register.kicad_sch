@@ -1049,6 +1049,10 @@
 		(color 0 0 0 0)
 		(uuid "9cfb1ebe-4a55-412c-8281-0059c911e852")
 	)
+	(no_connect
+		(at 176.53 68.58)
+		(uuid "986afd05-11a9-40a1-9205-19fe56cf5ac2")
+	)
 	(bus_entry
 		(at 123.19 33.02)
 		(size -2.54 -2.54)

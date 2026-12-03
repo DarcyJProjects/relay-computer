@@ -1006,6 +1006,22 @@
 		(color 0 0 0 0)
 		(uuid "f65afc8e-eaaa-4458-9955-b034bd65b412")
 	)
+	(no_connect
+		(at 76.2 87.63)
+		(uuid "29b98a12-7ac6-489a-af15-755dbea090ac")
+	)
+	(no_connect
+		(at 147.32 45.72)
+		(uuid "2fad9381-72d6-4431-92a1-03edf685c54a")
+	)
+	(no_connect
+		(at 147.32 87.63)
+		(uuid "571db2ab-2d4b-4633-bed8-8fb254731813")
+	)
+	(no_connect
+		(at 76.2 45.72)
+		(uuid "58a1995a-c34d-4cf2-bceb-4d37f390fb06")
+	)
 	(wire
 		(pts
 			(xy 115.57 55.88) (xy 151.13 55.88)

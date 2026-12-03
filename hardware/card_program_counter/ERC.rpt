@@ -1,0 +1,32 @@
+ERC report (2026-12-01T15:58:44, Encoding UTF8)
+Report includes: Errors
+
+***** Sheet /
+
+***** Sheet /6bit_MS_Register/MS_Bit1/
+
+***** Sheet /6bit_MS_Register/
+
+***** Sheet /6bit_MS_Register/MS_Bit0/
+
+***** Sheet /6bit_Incrementer/
+
+***** Sheet /6bit_MS_Register/MS_Bit2/
+
+***** Sheet /6bit_MS_Register/MS_Bit3/
+
+***** Sheet /6bit_MS_Register/MS_Bit4/
+
+***** Sheet /6bit_MS_Register/MS_Bit5/
+
+***** Sheet /2in_6bit_Multiplexer/
+
+***** Sheet /6bit_Contactor/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

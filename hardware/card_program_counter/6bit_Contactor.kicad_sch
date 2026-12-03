@@ -1134,6 +1134,34 @@
 		(color 0 0 0 0)
 		(uuid "ff43e961-405d-4d57-adc5-6aca19759d9a")
 	)
+	(no_connect
+		(at 96.52 68.58)
+		(uuid "0e5a09a4-933b-4b6f-b538-f5a2f0286766")
+	)
+	(no_connect
+		(at 96.52 88.9)
+		(uuid "1eac71f8-a4c7-42e7-92b3-7b6f72ef1136")
+	)
+	(no_connect
+		(at 96.52 48.26)
+		(uuid "45e71ed7-282e-43b0-b50b-41857e8f6fad")
+	)
+	(no_connect
+		(at 49.53 110.49)
+		(uuid "618f18ea-9763-4838-b9f4-fb759653539e")
+	)
+	(no_connect
+		(at 139.7 88.9)
+		(uuid "6db0214d-3ce4-4e14-ae6f-c785b0e93b65")
+	)
+	(no_connect
+		(at 139.7 68.58)
+		(uuid "9c9016df-6353-4497-841c-1b6bbb2de646")
+	)
+	(no_connect
+		(at 139.7 48.26)
+		(uuid "f9763668-fd18-4ab3-b49a-e72b4de8e3b7")
+	)
 	(bus_entry
 		(at 27.94 44.45)
 		(size -2.54 -2.54)
