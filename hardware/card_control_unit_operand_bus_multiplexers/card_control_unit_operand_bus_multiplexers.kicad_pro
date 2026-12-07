@@ -429,7 +429,7 @@
         "uuid": "12df8bd1-e3de-41ef-a9fe-9c53fea52305"
       }
     ],
-    "used_designators": "#FLG1-2,R1,J1-2,#PWR1-66,#PWR72-127,K1-62,LED1,C1,RN1-4,F1,D1-124",
+    "used_designators": "#FLG1-2,R1-2,J1-2,#PWR1-66,#PWR72-127,K1-62,LED1,C1,RN1-4,F1,D1-124",
     "variants": []
   },
   "sheets": [

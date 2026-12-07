@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "d8eba1ce-3f10-4f1a-8009-7db606305716")
+	(uuid "ce21e33f-5a40-46a8-b6cc-f1901049939f")
 	(paper "A5")
 	(title_block
 		(title "4-input 8-bit Multiplexer")
