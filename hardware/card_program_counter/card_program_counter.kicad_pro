@@ -640,7 +640,7 @@
         "pattern": "/R*_*"
       },
       {
-        "netclass": "HIGH_FANOUT",
+        "netclass": "PWR_BRANCH",
         "pattern": "/*PWR*"
       }
     ]

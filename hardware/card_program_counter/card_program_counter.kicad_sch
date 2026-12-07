@@ -7153,10 +7153,6 @@
 		(uuid "86d6190c-1006-426b-aa70-2ed4939aad9f")
 	)
 	(no_connect
-		(at 274.32 134.62)
-		(uuid "8cdff1f0-25e9-481e-9cbb-b5989693ba62")
-	)
-	(no_connect
 		(at 264.16 142.24)
 		(uuid "9a0b7c0a-3703-45ce-88b4-4433746784ec")
 	)
