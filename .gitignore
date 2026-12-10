@@ -24,3 +24,6 @@ fabrication_files/
 
 # Excel
 *~*
+
+# Python cache
+*.pyc
