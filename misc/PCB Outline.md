@@ -1,12 +1,10 @@
 ##### **SUMMARY**
 
-**PCB Relay Capacity:** 84
-
-**PCB Relay Capacity (MAX):** 91
+**PCB Relay Capacity:** 84 Theoretical, \~70-75 Practical
 
 
 
-**Total PCBs:** 
+**Total PCBs:**
 
 **Total PCBs, each rounded to nearest 5:**
 
@@ -179,7 +177,41 @@ Card 15		60 to 63	1 1 1 1			1, 3, 5, 7
 
 
 
-##### **Arithmetic Logic Unit:**
+
+
+
+
+##### **Arithmetic Logic Unit \[FIXED]:**
+
+**Relays:** 197
+
+**PCBS:** 3
+
+1. ALU Adder: \[ADD, ADDI, SUB, CMP, CMPI] (81 relays) ❌ may need to move some functionality to card 3 -> use ALU\_RES\_A or B bus for intercommunication
+2. ALU Bitwise: \[AND, ANDI], \[OR], \[XOR] (18 + 24 + 24 = 66 relays)
+3. ALU Shifter + Zero Flag: \[SHL], \[SHR], \[NOT] (8 + 8 + 16 + 18 = 50 relays)
+
+**PCB Designs:** 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+##### **Arithmetic Logic Unit \[OLD]:**
 
 **Relays:** 227
 
@@ -262,17 +294,17 @@ Card 15		60 to 63	1 1 1 1			1, 3, 5, 7
 
 ##### **Control Unit:**
 
-**Relays:** 362
+**Relays:** 375
 
 **PCBS:** 7
 
-1. Operation Decoders + Register Write to Decoder (35 + 4 = 39 relays)
-2. Contactors (71 relays)
+1. Operation Decoders + Branch Control \[BR, JMP, JMP\_IND, JZ, JNZ]: (35 + 16 = 51 relays)
+2. Bus Isolators: \[LDI, MOV], \[LDR, LDR\_IND, STR, STR\_IND], \[Receive from ALU] (10 + 42 + 8 = 60 relays)
 3. Operand Bus Multiplexers (56 relays)
-4. Register Card 1: R0 (49 relays)
-5. Register Card 2: R1 (49 relays)
-6. Register Card 3: R2 (49 relays)
-7. Register Card 4: R3 (49 relays)
+4. Register Card 1: R0 (52 relays)
+5. Register Card 2: R1 (52 relays)
+6. Register Card 3: R2 (52 relays)
+7. Register Card 4: R3 (52 relays)
 
 *Note: Despite inefficient filling of relays over the registers (only 58% relay capacity per PCB), with simple dip switches or solder pads, we can use a single PCB design across all four register cards, which would not be possible with optimal filling of relays as each PCB would have a different share of each registers relays. It would only reduce the PCB count by 1, while increasing the design count by 2.*
 
@@ -313,10 +345,6 @@ Card 15		60 to 63	1 1 1 1			1, 3, 5, 7
 * HALT
 * REG\_WRITE
 * ALU\_OUT\_EN
-* R0\_T1 \[*Can be removed by adding a Write To Decoder on each register card, rather than one on the operation decoder card]*
-* R1\_T1 \[*Can be removed by adding a Write To Decoder on each register card, rather than one on the operation decoder card]*
-* R2\_T1 \[*Can be removed by adding a Write To Decoder on each register card, rather than one on the operation decoder card]*
-* R3\_T1 \[*Can be removed by adding a Write To Decoder on each register card, rather than one on the operation decoder card]*
 
 
 
