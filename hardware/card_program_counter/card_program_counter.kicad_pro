@@ -649,7 +649,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "fabrication_files/",
+      "plot": "fabricationfiles/",
       "specctra_dsn": "",
       "step": "card_program_counter.step",
       "vrml": ""
