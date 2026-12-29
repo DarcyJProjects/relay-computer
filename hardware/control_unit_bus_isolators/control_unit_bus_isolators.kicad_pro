@@ -714,30 +714,6 @@
       "2in_AND_gate_isolated1"
     ],
     [
-      "415301b1-1368-4bbb-b527-73bc7fd1afb3",
-      "2bit_Decoder"
-    ],
-    [
-      "2c071176-ad0f-4379-ac8a-379fe96de078",
-      "2in_AND_gate"
-    ],
-    [
-      "b57b3368-fad0-4891-b5c2-6b7dad8dbe30",
-      "4in_OR_gate"
-    ],
-    [
-      "8374379c-77d4-413e-a8ba-6bc7cef198e6",
-      "NOT_gate"
-    ],
-    [
-      "77fcee6b-2ca9-4ef8-812d-9800113396cf",
-      "2in_AND_gate1"
-    ],
-    [
-      "78f233bd-1aab-4980-8a70-8bf16271b64d",
-      "6bit_Bus_Isolator1"
-    ],
-    [
       "f0c22bc0-6fb6-47f0-ac9d-03c64576f0f5",
       "8bit_Bus_Isolator2"
     ]

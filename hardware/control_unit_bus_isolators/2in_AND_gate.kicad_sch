@@ -1034,14 +1034,6 @@
 					(reference "D65")
 					(unit 1)
 				)
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/2c071176-ad0f-4379-ac8a-379fe96de078"
-					(reference "D111")
-					(unit 1)
-				)
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/77fcee6b-2ca9-4ef8-812d-9800113396cf"
-					(reference "D123")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -1131,14 +1123,6 @@
 			(project "control_unit_bus_isolators"
 				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/16657ad7-3492-4484-8b0f-e23c4ea3ea7a"
 					(reference "K33")
-					(unit 1)
-				)
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/2c071176-ad0f-4379-ac8a-379fe96de078"
-					(reference "K56")
-					(unit 1)
-				)
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/77fcee6b-2ca9-4ef8-812d-9800113396cf"
-					(reference "K62")
 					(unit 1)
 				)
 			)
@@ -1245,14 +1229,6 @@
 					(reference "D66")
 					(unit 1)
 				)
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/2c071176-ad0f-4379-ac8a-379fe96de078"
-					(reference "D112")
-					(unit 1)
-				)
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/77fcee6b-2ca9-4ef8-812d-9800113396cf"
-					(reference "D124")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -1329,14 +1305,6 @@
 			(project "control_unit_bus_isolators"
 				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/16657ad7-3492-4484-8b0f-e23c4ea3ea7a"
 					(reference "#PWR052")
-					(unit 1)
-				)
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/2c071176-ad0f-4379-ac8a-379fe96de078"
-					(reference "#PWR080")
-					(unit 1)
-				)
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/77fcee6b-2ca9-4ef8-812d-9800113396cf"
-					(reference "#PWR088")
 					(unit 1)
 				)
 			)

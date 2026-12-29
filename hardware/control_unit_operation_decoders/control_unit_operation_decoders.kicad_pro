@@ -429,7 +429,7 @@
         "uuid": "fcf368f5-3e0b-46b1-aaf8-d5518a962c14"
       }
     ],
-    "used_designators": "D1-70,#PWR1-47,J1-2,R1-2,#FLG1-2,K1-35,LED1,C1,F1,RN1-4",
+    "used_designators": "D1-70,#PWR1-65,J1-2,R1-2,#FLG1-2,K1-35,LED1,C1,F1,RN1-4",
     "variants": []
   },
   "sheets": [
@@ -452,6 +452,30 @@
     [
       "436c8893-93ac-451c-b576-5941d9a58a09",
       "4in_NOR_gate"
+    ],
+    [
+      "b234617c-19f2-4ab4-be29-094ca7851a52",
+      "2bit_Decoder"
+    ],
+    [
+      "58ea156f-5597-4210-83de-e8bed4e145f2",
+      "2in_AND_gate"
+    ],
+    [
+      "72708d9f-15cd-4484-b909-c2597b1ff6ce",
+      "2in_AND_gate1"
+    ],
+    [
+      "1ac4d030-0f90-4ba1-9743-bb87ff6284b3",
+      "4in_OR_gate"
+    ],
+    [
+      "71a64e27-b5ab-4f4c-b5ae-6cf74154e1fa",
+      "6bit_Bus_Isolator1"
+    ],
+    [
+      "fe7f0c08-0765-4aa5-94dc-6d46f7500e5f",
+      "NOT_gate"
     ]
   ],
   "text_variables": {},

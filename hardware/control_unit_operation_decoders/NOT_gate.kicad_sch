@@ -1083,7 +1083,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7efb9485-422d-4a51-9013-d0f0e4fcf434")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR065"
 			(at 106.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -1138,12 +1138,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "901a4fd5-cb16-45b1-a95a-fdf10fbd7365")
+			(uuid "7f072a5e-f4a3-4518-ac9b-0f0720b0c2f3")
 		)
 		(instances
-			(project "control_unit_bus_isolators"
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/8374379c-77d4-413e-a8ba-6bc7cef198e6"
-					(reference "#PWR087")
+			(project "control_unit_operation_decoders"
+				(path "/fcf368f5-3e0b-46b1-aaf8-d5518a962c14/fe7f0c08-0765-4aa5-94dc-6d46f7500e5f"
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -1160,7 +1160,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "860efc9b-ff1a-4eeb-bbbd-53f04ce7f2d8")
-		(property "Reference" "K61"
+		(property "Reference" "K?"
 			(at 98.044 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1217,24 +1217,24 @@
 			)
 		)
 		(pin "2"
-			(uuid "810bc176-22dc-4425-a8d0-c5e34cd987e9")
+			(uuid "c87644a1-06ae-4c0f-8c20-d6a7697b8186")
 		)
 		(pin "4"
-			(uuid "7a02b06e-c567-465d-9a2a-0f0a88eb8c0d")
+			(uuid "644fa305-0ba8-425d-ad31-1afdb46527e8")
 		)
 		(pin "1"
-			(uuid "5c544ac4-a7da-43f4-936c-6e9dc65b9e78")
+			(uuid "a2b333d7-a93f-41b5-aff9-1e9ec0a65cd4")
 		)
 		(pin "5"
-			(uuid "445f9b00-ce68-4d3e-a569-308e92593657")
+			(uuid "b992488f-184b-41cd-80ab-17cea985bc66")
 		)
 		(pin "3"
-			(uuid "9e4f5f51-5193-496a-9cba-fd8374c052e9")
+			(uuid "e67da436-f95c-45fb-9f9c-31432f2da14d")
 		)
 		(instances
-			(project "control_unit_bus_isolators"
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/8374379c-77d4-413e-a8ba-6bc7cef198e6"
-					(reference "K61")
+			(project "control_unit_operation_decoders"
+				(path "/fcf368f5-3e0b-46b1-aaf8-d5518a962c14/fe7f0c08-0765-4aa5-94dc-6d46f7500e5f"
+					(reference "K?")
 					(unit 1)
 				)
 			)
@@ -1252,7 +1252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90d5753b-bc3f-4e4b-8445-9f6d00286f27")
-		(property "Reference" "D122"
+		(property "Reference" "D?"
 			(at 81.534 54.864 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1330,15 +1330,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "30d71153-af08-485c-890f-1248631fbcc4")
+			(uuid "954a8224-5fae-47ab-95b4-4c8f274b8d34")
 		)
 		(pin "1"
-			(uuid "6dc2cccc-84b2-4bcd-a48b-9a48d0f8b586")
+			(uuid "1f126cc1-b6c1-49a5-9731-f7c225ba0c02")
 		)
 		(instances
-			(project "control_unit_bus_isolators"
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/8374379c-77d4-413e-a8ba-6bc7cef198e6"
-					(reference "D122")
+			(project "control_unit_operation_decoders"
+				(path "/fcf368f5-3e0b-46b1-aaf8-d5518a962c14/fe7f0c08-0765-4aa5-94dc-6d46f7500e5f"
+					(reference "D?")
 					(unit 1)
 				)
 			)
@@ -1356,7 +1356,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2482f04-fef5-4d08-ade2-336f165a87a1")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR064"
 			(at 82.55 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1411,12 +1411,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5296f48b-a982-4762-b29e-6db5dbf37cef")
+			(uuid "76eb2973-8017-406a-96d4-bc57264ed1f5")
 		)
 		(instances
-			(project "control_unit_bus_isolators"
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/8374379c-77d4-413e-a8ba-6bc7cef198e6"
-					(reference "#PWR086")
+			(project "control_unit_operation_decoders"
+				(path "/fcf368f5-3e0b-46b1-aaf8-d5518a962c14/fe7f0c08-0765-4aa5-94dc-6d46f7500e5f"
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -1434,7 +1434,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4a0e9d1-746d-4755-bba8-722763d67e28")
-		(property "Reference" "D121"
+		(property "Reference" "D?"
 			(at 81.534 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1512,15 +1512,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "fadd3ded-f3dd-4666-afa3-b904eeb2f8bf")
+			(uuid "08d3739f-928b-4e8a-894f-978c19b144d9")
 		)
 		(pin "1"
-			(uuid "9b33c5d3-d4db-4add-a3fd-8db52c884969")
+			(uuid "a5eee62d-5cad-4c74-add0-2e73d86e2c1d")
 		)
 		(instances
-			(project "control_unit_bus_isolators"
-				(path "/cebc0e2b-6227-4f74-ad39-dcc542464ab7/8374379c-77d4-413e-a8ba-6bc7cef198e6"
-					(reference "D121")
+			(project "control_unit_operation_decoders"
+				(path "/fcf368f5-3e0b-46b1-aaf8-d5518a962c14/fe7f0c08-0765-4aa5-94dc-6d46f7500e5f"
+					(reference "D?")
 					(unit 1)
 				)
 			)
