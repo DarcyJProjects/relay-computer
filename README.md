@@ -1,4 +1,4 @@
-# 11-Bit Electromechanical Relay Computer
+# 8-Bit Electromechanical Relay Computer
 
 Design files, KiCad schematics/PCBs, CAD models, and planning notes for my 11-bit Harvard-architecture relay computer. Semiconductors are only used for flyback protection, LED displays, and the power supply - not for any logic or computation.
 
